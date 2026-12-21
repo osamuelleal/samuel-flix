@@ -1,0 +1,3861 @@
+[
+  {
+    "id": "matrix",
+    "title": "Matrix",
+    "originalTitle": "The Matrix",
+    "year": 1999,
+    "genres": [
+      "Ação",
+      "Ficção Científica"
+    ],
+    "rating": 8.7,
+    "runtime": 136,
+    "director": "Lana Wachowski, Lilly Wachowski",
+    "keywords": [
+      "inteligência artificial",
+      "distopia",
+      "futuro"
+    ],
+    "synopsis": "Um hacker descobre que a realidade cotidiana é uma simulação e entra para a resistência que tenta libertar a humanidade.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/dXNAPwY7VrqMAo51EKhhCJfaGb5.jpg"
+  },
+  {
+    "id": "inception",
+    "title": "A Origem",
+    "originalTitle": "Inception",
+    "year": 2010,
+    "genres": [
+      "Ação",
+      "Ficção Científica"
+    ],
+    "rating": 8.8,
+    "runtime": 148,
+    "director": "Christopher Nolan",
+    "keywords": [
+      "sonhos",
+      "tensão",
+      "heist"
+    ],
+    "synopsis": "Um ladrão que invade sonhos é contratado para plantar uma ideia na mente de um herdeiro.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/ljsZTbVsrQSqZgWeep2B1QiDKuh.jpg"
+  },
+  {
+    "id": "interstellar",
+    "title": "Interestelar",
+    "originalTitle": "Interstellar",
+    "year": 2014,
+    "genres": [
+      "Ficção Científica",
+      "Drama"
+    ],
+    "rating": 8.7,
+    "runtime": 169,
+    "director": "Christopher Nolan",
+    "keywords": [
+      "espaço",
+      "família",
+      "futuro"
+    ],
+    "synopsis": "Exploradores atravessam um buraco de minhoca em busca de um novo lar para a humanidade.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/yQvGrMoipbRoddT0ZR8tPoR7NfX.jpg"
+  },
+  {
+    "id": "blade-runner",
+    "title": "Blade Runner: O Caçador de Androides",
+    "originalTitle": "Blade Runner",
+    "year": 1982,
+    "genres": [
+      "Ficção Científica",
+      "Suspense"
+    ],
+    "rating": 8.1,
+    "runtime": 117,
+    "director": "Ridley Scott",
+    "keywords": [
+      "inteligência artificial",
+      "distopia",
+      "identidade"
+    ],
+    "synopsis": "Num futuro chuvoso, um caçador precisa aposentar replicantes que só querem mais tempo de vida.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/63N9uy8nd9j7Eog2axPQ8lbr3Wj.jpg"
+  },
+  {
+    "id": "blade-runner-2049",
+    "title": "Blade Runner 2049",
+    "originalTitle": "Blade Runner 2049",
+    "year": 2017,
+    "genres": [
+      "Ficção Científica",
+      "Drama"
+    ],
+    "rating": 8,
+    "runtime": 164,
+    "director": "Denis Villeneuve",
+    "keywords": [
+      "inteligência artificial",
+      "distopia",
+      "identidade"
+    ],
+    "synopsis": "Um blade runner descobre um segredo enterrado que pode mudar o lugar dos replicantes no mundo.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/gajva2L0rPYkEWjzgFlBXCAVBE5.jpg"
+  },
+  {
+    "id": "arrival",
+    "title": "A Chegada",
+    "originalTitle": "Arrival",
+    "year": 2016,
+    "genres": [
+      "Ficção Científica",
+      "Drama"
+    ],
+    "rating": 7.9,
+    "runtime": 116,
+    "director": "Denis Villeneuve",
+    "keywords": [
+      "alienígenas",
+      "identidade",
+      "tensão"
+    ],
+    "synopsis": "Uma linguista tenta decifrar a língua de visitantes alienígenas antes que o medo vire guerra.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/pEzNVQfdzYDzVK0XqxERIw2x2se.jpg"
+  },
+  {
+    "id": "dune",
+    "title": "Duna",
+    "originalTitle": "Dune",
+    "year": 2021,
+    "genres": [
+      "Ficção Científica",
+      "Aventura"
+    ],
+    "rating": 8,
+    "runtime": 155,
+    "director": "Denis Villeneuve",
+    "keywords": [
+      "aventura épica",
+      "poder",
+      "futuro"
+    ],
+    "synopsis": "O herdeiro de uma casa nobre chega a um planeta deserto cujo recurso vale mais do que qualquer trono.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/v1tRXZ4JtD2Iv6fjkPvT4GiwslV.jpg"
+  },
+  {
+    "id": "dune-2",
+    "title": "Duna: Parte Dois",
+    "originalTitle": "Dune: Part Two",
+    "year": 2024,
+    "genres": [
+      "Ficção Científica",
+      "Aventura"
+    ],
+    "rating": 8.5,
+    "runtime": 166,
+    "director": "Denis Villeneuve",
+    "keywords": [
+      "aventura épica",
+      "poder",
+      "vingança"
+    ],
+    "synopsis": "Paul Atreides abraça o deserto e o mito ao redor do seu nome para enfrentar o império.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/6izwz7rsy95ARzTR3poZ8H6c5pp.jpg"
+  },
+  {
+    "id": "martian",
+    "title": "Perdido em Marte",
+    "originalTitle": "The Martian",
+    "year": 2015,
+    "genres": [
+      "Ficção Científica",
+      "Aventura"
+    ],
+    "rating": 8,
+    "runtime": 144,
+    "director": "Ridley Scott",
+    "keywords": [
+      "espaço",
+      "sobrevivência",
+      "esperança"
+    ],
+    "synopsis": "Dado como morto, um astronauta precisa cultivar comida e engenho para sobreviver sozinho em Marte.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/5BHuvQ6p9kfc091Z8RiFNhCwL4b.jpg"
+  },
+  {
+    "id": "alien",
+    "title": "Alien, o Oitavo Passageiro",
+    "originalTitle": "Alien",
+    "year": 1979,
+    "genres": [
+      "Terror",
+      "Ficção Científica"
+    ],
+    "rating": 8.5,
+    "runtime": 117,
+    "director": "Ridley Scott",
+    "keywords": [
+      "espaço",
+      "alienígenas",
+      "sobrevivência"
+    ],
+    "synopsis": "A tripulação de uma nave comercial acorda cedo demais e descobre que não está sozinha a bordo.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/vfrQk5IPloGg1v9Rzbh2Eg3VGyM.jpg"
+  },
+  {
+    "id": "aliens",
+    "title": "Aliens, o Resgate",
+    "originalTitle": "Aliens",
+    "year": 1986,
+    "genres": [
+      "Ação",
+      "Ficção Científica"
+    ],
+    "rating": 8.4,
+    "runtime": 137,
+    "director": "James Cameron",
+    "keywords": [
+      "espaço",
+      "alienígenas",
+      "sobrevivência"
+    ],
+    "synopsis": "Ripley volta à colônia infestada com fuzileiros e uma promessa de não deixar ninguém para trás.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/r1x5JGpyqZU8PYhbs4UcrO1Xb6x.jpg"
+  },
+  {
+    "id": "terminator-2",
+    "title": "O Exterminador do Futuro 2: O Julgamento Final",
+    "originalTitle": "Terminator 2: Judgment Day",
+    "year": 1991,
+    "genres": [
+      "Ação",
+      "Ficção Científica"
+    ],
+    "rating": 8.6,
+    "runtime": 137,
+    "director": "James Cameron",
+    "keywords": [
+      "inteligência artificial",
+      "futuro",
+      "sobrevivência"
+    ],
+    "synopsis": "Um exterminador reprogramado protege o adolescente de quem depende o futuro da humanidade.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/jFTVD4XoWQTcg7wdyJKa8PEds5q.jpg"
+  },
+  {
+    "id": "terminator",
+    "title": "O Exterminador do Futuro",
+    "originalTitle": "The Terminator",
+    "year": 1984,
+    "genres": [
+      "Ação",
+      "Ficção Científica"
+    ],
+    "rating": 8.1,
+    "runtime": 107,
+    "director": "James Cameron",
+    "keywords": [
+      "inteligência artificial",
+      "futuro",
+      "tensão"
+    ],
+    "synopsis": "Uma máquina vem do futuro para matar a mulher cujo filho ainda vai liderar a resistência.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/qvktm0BHcnmDpul4Hz01GIazWPr.jpg"
+  },
+  {
+    "id": "back-to-the-future",
+    "title": "De Volta para o Futuro",
+    "originalTitle": "Back to the Future",
+    "year": 1985,
+    "genres": [
+      "Aventura",
+      "Comédia"
+    ],
+    "rating": 8.5,
+    "runtime": 116,
+    "director": "Robert Zemeckis",
+    "keywords": [
+      "viagem no tempo",
+      "família",
+      "amizade"
+    ],
+    "synopsis": "Um skate e um DeLorean mandam Marty para 1955, onde ele precisa garantir que os pais se apaixonem.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/vN5B5WgYscRGcQpVhHl6p9DDTP0.jpg"
+  },
+  {
+    "id": "star-wars",
+    "title": "Star Wars: Uma Nova Esperança",
+    "originalTitle": "Star Wars",
+    "year": 1977,
+    "genres": [
+      "Aventura",
+      "Ficção Científica"
+    ],
+    "rating": 8.6,
+    "runtime": 121,
+    "director": "George Lucas",
+    "keywords": [
+      "espaço",
+      "aventura épica",
+      "esperança"
+    ],
+    "synopsis": "Um fazendeiro do deserto se junta a contrabandistas e uma princesa para enfrentar o Império.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/fai0rspsNeJCS69wHNjOdWxcI7P.jpg"
+  },
+  {
+    "id": "empire",
+    "title": "Star Wars: O Império Contra-Ataca",
+    "originalTitle": "The Empire Strikes Back",
+    "year": 1980,
+    "genres": [
+      "Aventura",
+      "Ficção Científica"
+    ],
+    "rating": 8.7,
+    "runtime": 124,
+    "director": "Irvin Kershner",
+    "keywords": [
+      "espaço",
+      "aventura épica",
+      "traição"
+    ],
+    "synopsis": "A rebelião recua para o gelo enquanto Luke busca um mestre e descobre o preço da sua origem.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/nNAeTmF4CtdSgMDplXTDPOpYzsX.jpg"
+  },
+  {
+    "id": "jedi",
+    "title": "Star Wars: O Retorno de Jedi",
+    "originalTitle": "Return of the Jedi",
+    "year": 1983,
+    "genres": [
+      "Aventura",
+      "Ficção Científica"
+    ],
+    "rating": 8.3,
+    "runtime": 131,
+    "director": "Richard Marquand",
+    "keywords": [
+      "espaço",
+      "aventura épica",
+      "redenção"
+    ],
+    "synopsis": "Amigos se reúnem para libertar Han e encarar o Imperador na floresta e no espaço.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/jQYlydvHm3kUix1f8prMucrplhm.jpg"
+  },
+  {
+    "id": "rogue-one",
+    "title": "Rogue One: Uma História Star Wars",
+    "originalTitle": "Rogue One",
+    "year": 2016,
+    "genres": [
+      "Ação",
+      "Ficção Científica"
+    ],
+    "rating": 7.8,
+    "runtime": 133,
+    "director": "Gareth Edwards",
+    "keywords": [
+      "espaço",
+      "guerra",
+      "coragem"
+    ],
+    "synopsis": "Um grupo sem nome rouba os planos da Estrela da Morte numa missão que ninguém espera sobreviver.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/1zoZ0e2q34FUnT7xuEnGazBFrbL.jpg"
+  },
+  {
+    "id": "mad-max",
+    "title": "Mad Max: Estrada da Fúria",
+    "originalTitle": "Mad Max: Fury Road",
+    "year": 2015,
+    "genres": [
+      "Ação",
+      "Aventura"
+    ],
+    "rating": 8.1,
+    "runtime": 120,
+    "director": "George Miller",
+    "keywords": [
+      "apocalipse",
+      "sobrevivência",
+      "coragem"
+    ],
+    "synopsis": "Num deserto sem lei, uma fuga de caminhão vira guerra contra um tirano que controla a água.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/ulcAi4dKpAjHwYGS08vNyx9H6I9.jpg"
+  },
+  {
+    "id": "ex-machina",
+    "title": "Ex Machina: Instinto Artificial",
+    "originalTitle": "Ex Machina",
+    "year": 2014,
+    "genres": [
+      "Ficção Científica",
+      "Suspense"
+    ],
+    "rating": 7.7,
+    "runtime": 108,
+    "director": "Alex Garland",
+    "keywords": [
+      "inteligência artificial",
+      "identidade",
+      "tensão"
+    ],
+    "synopsis": "Um programador passa uma semana numa mansão isolada testando se um robô realmente pensa.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/dmJW8IAKHKxFNiUnoDR7JfsK7Rp.jpg"
+  },
+  {
+    "id": "her",
+    "title": "Ela",
+    "originalTitle": "Her",
+    "year": 2013,
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "rating": 8,
+    "runtime": 126,
+    "director": "Spike Jonze",
+    "keywords": [
+      "inteligência artificial",
+      "amor",
+      "identidade"
+    ],
+    "synopsis": "Um escritor solitário se apaixona pelo sistema operacional que organiza a vida dele.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/eCOtqtfvn7mxGl6nfmq4b1exJRc.jpg"
+  },
+  {
+    "id": "edge-of-tomorrow",
+    "title": "No Limite do Amanhã",
+    "originalTitle": "Edge of Tomorrow",
+    "year": 2014,
+    "genres": [
+      "Ação",
+      "Ficção Científica"
+    ],
+    "rating": 7.9,
+    "runtime": 113,
+    "director": "Doug Liman",
+    "keywords": [
+      "viagem no tempo",
+      "guerra",
+      "alienígenas"
+    ],
+    "synopsis": "Um oficial covarde revive o mesmo dia de batalha até aprender a vencer a invasão.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/nBM9MMa2WCwvMG4IJ3eiGUdbPe6.jpg"
+  },
+  {
+    "id": "minority-report",
+    "title": "Minority Report: A Nova Lei",
+    "originalTitle": "Minority Report",
+    "year": 2002,
+    "genres": [
+      "Ação",
+      "Ficção Científica"
+    ],
+    "rating": 7.7,
+    "runtime": 145,
+    "director": "Steven Spielberg",
+    "keywords": [
+      "futuro",
+      "investigação",
+      "injustiça"
+    ],
+    "synopsis": "O chefe de uma polícia que prende crimes antes que aconteçam vira o próximo acusado.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/qtgFcnwh9dAFLocsDk2ySDVS8UF.jpg"
+  },
+  {
+    "id": "children-of-men",
+    "title": "Filhos da Esperança",
+    "originalTitle": "Children of Men",
+    "year": 2006,
+    "genres": [
+      "Drama",
+      "Ficção Científica"
+    ],
+    "rating": 7.9,
+    "runtime": 109,
+    "director": "Alfonso Cuarón",
+    "keywords": [
+      "distopia",
+      "esperança",
+      "futuro"
+    ],
+    "synopsis": "Num mundo sem nascimentos, um homem cínico escolta a única mulher grávida do planeta.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/k9IAS4TehZFcKi4HVByxZNPfqex.jpg"
+  },
+  {
+    "id": "district-9",
+    "title": "Distrito 9",
+    "originalTitle": "District 9",
+    "year": 2009,
+    "genres": [
+      "Ficção Científica",
+      "Ação"
+    ],
+    "rating": 7.9,
+    "runtime": 112,
+    "director": "Neill Blomkamp",
+    "keywords": [
+      "alienígenas",
+      "injustiça",
+      "identidade"
+    ],
+    "synopsis": "Um burocrata encarregado de despejar alienígenas refugiados começa a se transformar num deles.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/tuGlQkqLxnodDSk6mp5c2wvxUEd.jpg"
+  },
+  {
+    "id": "fifth-element",
+    "title": "O Quinto Elemento",
+    "originalTitle": "The Fifth Element",
+    "year": 1997,
+    "genres": [
+      "Ação",
+      "Ficção Científica"
+    ],
+    "rating": 7.6,
+    "runtime": 126,
+    "director": "Luc Besson",
+    "keywords": [
+      "espaço",
+      "aventura épica",
+      "amor"
+    ],
+    "synopsis": "Um taxista do futuro cruza o caminho do ser que pode impedir o fim do mundo.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/fPtlCO1yQtnoLHOwKtWz7db6RGU.jpg"
+  },
+  {
+    "id": "avatar",
+    "title": "Avatar",
+    "originalTitle": "Avatar",
+    "year": 2009,
+    "genres": [
+      "Ficção Científica",
+      "Aventura"
+    ],
+    "rating": 7.9,
+    "runtime": 162,
+    "director": "James Cameron",
+    "keywords": [
+      "espaço",
+      "aventura épica",
+      "esperança"
+    ],
+    "synopsis": "Um ex-fuzileiro infiltra um povo de Pandora e acaba defendendo a floresta que veio conquistar.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/gKY6q7SjCkAU6FqvqWybDYgUKIF.jpg"
+  },
+  {
+    "id": "avatar-2",
+    "title": "Avatar: O Caminho da Água",
+    "originalTitle": "Avatar: The Way of Water",
+    "year": 2022,
+    "genres": [
+      "Ficção Científica",
+      "Aventura"
+    ],
+    "rating": 7.6,
+    "runtime": 192,
+    "director": "James Cameron",
+    "keywords": [
+      "família",
+      "aventura épica",
+      "sobrevivência"
+    ],
+    "synopsis": "A família de Jake se refugia entre os recifes quando a guerra volta a Pandora.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/t6HIqrRAclMCA60NsSmeqe9RmNV.jpg"
+  },
+  {
+    "id": "tenet",
+    "title": "Tenet",
+    "originalTitle": "Tenet",
+    "year": 2020,
+    "genres": [
+      "Ação",
+      "Ficção Científica"
+    ],
+    "rating": 7.3,
+    "runtime": 150,
+    "director": "Christopher Nolan",
+    "keywords": [
+      "viagem no tempo",
+      "tensão",
+      "heist"
+    ],
+    "synopsis": "Um agente manipula o tempo invertido para impedir uma catástrofe que ainda não tem nome.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/rrKH3VhHssGTCfPuaEQkxvEoElv.jpg"
+  },
+  {
+    "id": "looper",
+    "title": "Looper: Assassinos do Futuro",
+    "originalTitle": "Looper",
+    "year": 2012,
+    "genres": [
+      "Ação",
+      "Ficção Científica"
+    ],
+    "rating": 7.4,
+    "runtime": 119,
+    "director": "Rian Johnson",
+    "keywords": [
+      "viagem no tempo",
+      "identidade",
+      "tensão"
+    ],
+    "synopsis": "Um assassino de aluguel descobre que o próximo alvo enviado do futuro é ele mesmo.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/sNjL6SqErDBE8OUZlrDLkexfsCj.jpg"
+  },
+  {
+    "id": "gravity",
+    "title": "Gravidade",
+    "originalTitle": "Gravity",
+    "year": 2013,
+    "genres": [
+      "Ficção Científica",
+      "Suspense"
+    ],
+    "rating": 7.7,
+    "runtime": 91,
+    "director": "Alfonso Cuarón",
+    "keywords": [
+      "espaço",
+      "sobrevivência",
+      "coragem"
+    ],
+    "synopsis": "Dois astronautas ficam à deriva depois que destroços destroem o ônibus espacial.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/kZ2nZw8D681aphje8NJi8EfbL1U.jpg"
+  },
+  {
+    "id": "gattaca",
+    "title": "Gattaca: Experiência Genética",
+    "originalTitle": "Gattaca",
+    "year": 1997,
+    "genres": [
+      "Ficção Científica",
+      "Drama"
+    ],
+    "rating": 7.8,
+    "runtime": 106,
+    "director": "Andrew Niccol",
+    "keywords": [
+      "futuro",
+      "identidade",
+      "injustiça"
+    ],
+    "synopsis": "Numa sociedade dividida pelo DNA, um homem “inválido” assume a identidade de outro para ir ao espaço.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/eSKr5Fl1MEC7zpAXaLWBWSBjgJq.jpg"
+  },
+  {
+    "id": "moon",
+    "title": "Moon",
+    "originalTitle": "Moon",
+    "year": 2009,
+    "genres": [
+      "Ficção Científica",
+      "Drama"
+    ],
+    "rating": 7.8,
+    "runtime": 97,
+    "director": "Duncan Jones",
+    "keywords": [
+      "espaço",
+      "identidade",
+      "futuro"
+    ],
+    "synopsis": "O único funcionário de uma base lunar começa a desconfiar da empresa e da própria memória.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/35IU0Mq0zFsN1mYwDGts5mKc77n.jpg"
+  },
+  {
+    "id": "et",
+    "title": "E.T.: O Extraterrestre",
+    "originalTitle": "E.T. the Extra-Terrestrial",
+    "year": 1982,
+    "genres": [
+      "Ficção Científica",
+      "Aventura"
+    ],
+    "rating": 7.9,
+    "runtime": 115,
+    "director": "Steven Spielberg",
+    "keywords": [
+      "alienígenas",
+      "amizade",
+      "família"
+    ],
+    "synopsis": "Um garoto esconde um visitante perdido e tenta ajudá-lo a voltar para casa.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/an0nD6uq6byfxXCfk6lQBzdL2J1.jpg"
+  },
+  {
+    "id": "2001",
+    "title": "2001: Uma Odisseia no Espaço",
+    "originalTitle": "2001: A Space Odyssey",
+    "year": 1968,
+    "genres": [
+      "Ficção Científica",
+      "Aventura"
+    ],
+    "rating": 8.3,
+    "runtime": 149,
+    "director": "Stanley Kubrick",
+    "keywords": [
+      "espaço",
+      "inteligência artificial",
+      "futuro"
+    ],
+    "synopsis": "Da pré-história a Júpiter, uma missão silenciosa esbarra numa inteligência que não cabe em palavras.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/ve72VxNqjGM69Uky4WTo2bK6rfq.jpg"
+  },
+  {
+    "id": "everything-everywhere",
+    "title": "Tudo em Todo o Lugar ao Mesmo Tempo",
+    "originalTitle": "Everything Everywhere All at Once",
+    "year": 2022,
+    "genres": [
+      "Ação",
+      "Comédia"
+    ],
+    "rating": 7.8,
+    "runtime": 139,
+    "director": "Daniel Kwan, Daniel Scheinert",
+    "keywords": [
+      "identidade",
+      "família",
+      "sátira"
+    ],
+    "synopsis": "Uma lavanderia, um imposto atrasado e todos os universos possíveis desabam sobre uma mulher esgotada.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/u68AjlvlutfEIcpmbYpKcdi09ut.jpg"
+  },
+  {
+    "id": "guardians",
+    "title": "Guardiões da Galáxia",
+    "originalTitle": "Guardians of the Galaxy",
+    "year": 2014,
+    "genres": [
+      "Ação",
+      "Ficção Científica"
+    ],
+    "rating": 8,
+    "runtime": 121,
+    "director": "James Gunn",
+    "keywords": [
+      "espaço",
+      "amizade",
+      "música"
+    ],
+    "synopsis": "Um bando de desajustados do espaço precisa parar de brigar entre si para salvar a galáxia.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/r7vmZjiyZw9rpJMQJdXpjgiCOk9.jpg"
+  },
+  {
+    "id": "the-thing",
+    "title": "O Enigma de Outro Mundo",
+    "originalTitle": "The Thing",
+    "year": 1982,
+    "genres": [
+      "Terror",
+      "Ficção Científica"
+    ],
+    "rating": 8.2,
+    "runtime": 109,
+    "director": "John Carpenter",
+    "keywords": [
+      "alienígenas",
+      "terror psicológico",
+      "tensão"
+    ],
+    "synopsis": "Numa estação na Antártida, uma criatura imita qualquer pessoa e a confiança acaba primeiro.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/tzGY49kseSE9QAKk47uuDGwnSCu.jpg"
+  },
+  {
+    "id": "ready-player-one",
+    "title": "Jogador Nº 1",
+    "originalTitle": "Ready Player One",
+    "year": 2018,
+    "genres": [
+      "Ação",
+      "Ficção Científica"
+    ],
+    "rating": 7.4,
+    "runtime": 140,
+    "director": "Steven Spielberg",
+    "keywords": [
+      "futuro",
+      "nostalgia",
+      "aventura épica"
+    ],
+    "synopsis": "Num mundo empobrecido, a caça a um easter egg virtual decide quem controla o oásis digital.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/pU1ULUq8D3iRxl1fdX2lZIzdHuI.jpg"
+  },
+  {
+    "id": "dark-knight",
+    "title": "Batman: O Cavaleiro das Trevas",
+    "originalTitle": "The Dark Knight",
+    "year": 2008,
+    "genres": [
+      "Ação",
+      "Crime"
+    ],
+    "rating": 9,
+    "runtime": 152,
+    "director": "Christopher Nolan",
+    "keywords": [
+      "super-heróis",
+      "vingança",
+      "tensão"
+    ],
+    "synopsis": "Gotham enfrenta um criminoso sem regras enquanto Batman descobre o custo de ser símbolo.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/qJ2tW6WMUDux911r6m7haRef0WH.jpg"
+  },
+  {
+    "id": "batman-begins",
+    "title": "Batman Begins",
+    "originalTitle": "Batman Begins",
+    "year": 2005,
+    "genres": [
+      "Ação",
+      "Crime"
+    ],
+    "rating": 8.2,
+    "runtime": 140,
+    "director": "Christopher Nolan",
+    "keywords": [
+      "super-heróis",
+      "identidade",
+      "vingança"
+    ],
+    "synopsis": "Bruce Wayne aprende a transformar medo e luto na máscara que Gotham ainda não pediu.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/sPX89Td70IDDjVr85jdSBb4rWGr.jpg"
+  },
+  {
+    "id": "dark-knight-rises",
+    "title": "Batman: O Cavaleiro das Trevas Ressurge",
+    "originalTitle": "The Dark Knight Rises",
+    "year": 2012,
+    "genres": [
+      "Ação",
+      "Aventura"
+    ],
+    "rating": 8.4,
+    "runtime": 164,
+    "director": "Christopher Nolan",
+    "keywords": [
+      "super-heróis",
+      "poder",
+      "coragem"
+    ],
+    "synopsis": "Anos depois de sumir, Bruce precisa voltar quando uma revolução armada cerca a cidade.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/hr0L2aueqlP2BYUblTTjmtn0hw4.jpg"
+  },
+  {
+    "id": "the-batman",
+    "title": "Batman",
+    "originalTitle": "The Batman",
+    "year": 2022,
+    "genres": [
+      "Ação",
+      "Crime"
+    ],
+    "rating": 7.8,
+    "runtime": 176,
+    "director": "Matt Reeves",
+    "keywords": [
+      "super-heróis",
+      "investigação",
+      "vingança"
+    ],
+    "synopsis": "Um Batman no segundo ano persegue um assassino que transforma Gotham num enigma.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/74xTEgt7R36Fpooo50r9T25onhq.jpg"
+  },
+  {
+    "id": "joker",
+    "title": "Coringa",
+    "originalTitle": "Joker",
+    "year": 2019,
+    "genres": [
+      "Crime",
+      "Drama"
+    ],
+    "rating": 8.4,
+    "runtime": 122,
+    "director": "Todd Phillips",
+    "keywords": [
+      "identidade",
+      "injustiça",
+      "tensão"
+    ],
+    "synopsis": "Um comediante ignorado atravessa a cidade rindo do abismo que Gotham cavou para ele.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/udDclJoHjfjb8Ekgsd4FDteOkCU.jpg"
+  },
+  {
+    "id": "john-wick",
+    "title": "John Wick: De Volta ao Jogo",
+    "originalTitle": "John Wick",
+    "year": 2014,
+    "genres": [
+      "Ação",
+      "Suspense"
+    ],
+    "rating": 7.4,
+    "runtime": 101,
+    "director": "Chad Stahelski",
+    "keywords": [
+      "vingança",
+      "crime organizado",
+      "tensão"
+    ],
+    "synopsis": "Um viúvo aposentado do crime volta à ativa quando o passado mata o último laço que lhe restava.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/wXqWR7dHncNRbxoEGybEy7QTe9h.jpg"
+  },
+  {
+    "id": "john-wick-4",
+    "title": "John Wick 4: Baba Yaga",
+    "originalTitle": "John Wick: Chapter 4",
+    "year": 2023,
+    "genres": [
+      "Ação",
+      "Suspense"
+    ],
+    "rating": 7.7,
+    "runtime": 169,
+    "director": "Chad Stahelski",
+    "keywords": [
+      "vingança",
+      "crime organizado",
+      "coragem"
+    ],
+    "synopsis": "Com o submundo inteiro no seu encalço, Wick busca uma saída que só um duelo pode abrir.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/vZloFAK7NmvMGKE7VkF5UHaz0I.jpg"
+  },
+  {
+    "id": "die-hard",
+    "title": "Duro de Matar",
+    "originalTitle": "Die Hard",
+    "year": 1988,
+    "genres": [
+      "Ação",
+      "Suspense"
+    ],
+    "rating": 8.2,
+    "runtime": 132,
+    "director": "John McTiernan",
+    "keywords": [
+      "heist",
+      "tensão",
+      "coragem"
+    ],
+    "synopsis": "Um policial nova-iorquino passa o Natal descalço enfrentando terroristas num arranha-céu.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/7Bjd8kfmDSOzpmhySpEhkUyK2oH.jpg"
+  },
+  {
+    "id": "fallout",
+    "title": "Missão: Impossível - Efeito Fallout",
+    "originalTitle": "Mission: Impossible - Fallout",
+    "year": 2018,
+    "genres": [
+      "Ação",
+      "Aventura"
+    ],
+    "rating": 7.7,
+    "runtime": 147,
+    "director": "Christopher McQuarrie",
+    "keywords": [
+      "heist",
+      "tensão",
+      "traição"
+    ],
+    "synopsis": "Ethan Hunt corre contra o relógio quando uma missão para recuperar plutônio dá errado.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/AkJQpZp9WoNdj7pLYSj1L0RcMMN.jpg"
+  },
+  {
+    "id": "skyfall",
+    "title": "007: Operação Skyfall",
+    "originalTitle": "Skyfall",
+    "year": 2012,
+    "genres": [
+      "Ação",
+      "Suspense"
+    ],
+    "rating": 7.8,
+    "runtime": 143,
+    "director": "Sam Mendes",
+    "keywords": [
+      "investigação",
+      "traição",
+      "poder"
+    ],
+    "synopsis": "Bond, dado como morto, volta para proteger M de alguém que conhece todos os segredos do serviço.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/d0IVecFQvsGdSbnMAHqiYsNYaJT.jpg"
+  },
+  {
+    "id": "casino-royale",
+    "title": "007: Cassino Royale",
+    "originalTitle": "Casino Royale",
+    "year": 2006,
+    "genres": [
+      "Ação",
+      "Suspense"
+    ],
+    "rating": 8,
+    "runtime": 144,
+    "director": "Martin Campbell",
+    "keywords": [
+      "heist",
+      "tensão",
+      "traição"
+    ],
+    "synopsis": "O 007 recém-promovido encara um banqueiro do terror numa mesa de pôquer em Montenegro.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/lMrxYKKhd4lqRzwUHAy5gcx9PSO.jpg"
+  },
+  {
+    "id": "bourne",
+    "title": "A Identidade Bourne",
+    "originalTitle": "The Bourne Identity",
+    "year": 2002,
+    "genres": [
+      "Ação",
+      "Suspense"
+    ],
+    "rating": 7.9,
+    "runtime": 119,
+    "director": "Doug Liman",
+    "keywords": [
+      "identidade",
+      "investigação",
+      "tensão"
+    ],
+    "synopsis": "Um homem pescado no mar não sabe o próprio nome, mas o corpo lembra como lutar.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/aP8swke3gmowbkfZ6lmNidu0y9p.jpg"
+  },
+  {
+    "id": "gladiator",
+    "title": "Gladiador",
+    "originalTitle": "Gladiator",
+    "year": 2000,
+    "genres": [
+      "Ação",
+      "Drama"
+    ],
+    "rating": 8.5,
+    "runtime": 155,
+    "director": "Ridley Scott",
+    "keywords": [
+      "vingança",
+      "poder",
+      "coragem"
+    ],
+    "synopsis": "Um general romano traído vira gladiador e transforma a arena no caminho de volta a Roma.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/aDb548BOkFfI4nFm0kx8A3Ezh7H.jpg"
+  },
+  {
+    "id": "raiders",
+    "title": "Os Caçadores da Arca Perdida",
+    "originalTitle": "Raiders of the Lost Ark",
+    "year": 1981,
+    "genres": [
+      "Aventura",
+      "Ação"
+    ],
+    "rating": 8.4,
+    "runtime": 115,
+    "director": "Steven Spielberg",
+    "keywords": [
+      "aventura épica",
+      "investigação",
+      "tensão"
+    ],
+    "synopsis": "Indiana Jones corre contra nazistas atrás de uma relíquia que ninguém deveria abrir.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/ceG9VzoRAVGwivFU403Wc3AHRys.jpg"
+  },
+  {
+    "id": "last-crusade",
+    "title": "Indiana Jones e a Última Cruzada",
+    "originalTitle": "Indiana Jones and the Last Crusade",
+    "year": 1989,
+    "genres": [
+      "Aventura",
+      "Ação"
+    ],
+    "rating": 8.2,
+    "runtime": 127,
+    "director": "Steven Spielberg",
+    "keywords": [
+      "aventura épica",
+      "família",
+      "investigação"
+    ],
+    "synopsis": "Indy e o pai atravessam a Europa atrás do cálice, discutindo o caminho inteiro.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/sizg1AU8f8JDZX4QIgE4pjUMBvx.jpg"
+  },
+  {
+    "id": "pirates",
+    "title": "Piratas do Caribe: A Maldição do Pérola Negra",
+    "originalTitle": "Pirates of the Caribbean: The Curse of the Black Pearl",
+    "year": 2003,
+    "genres": [
+      "Aventura",
+      "Fantasia"
+    ],
+    "rating": 8.1,
+    "runtime": 143,
+    "director": "Gore Verbinski",
+    "keywords": [
+      "aventura épica",
+      "magia",
+      "amizade"
+    ],
+    "synopsis": "Um ferreiro e um pirata excêntrico perseguem um navio fantasma para resgatar uma mulher raptada.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/poHwCZeWzJCShH7tOjg8RIoyjcw.jpg"
+  },
+  {
+    "id": "top-gun",
+    "title": "Top Gun: Maverick",
+    "originalTitle": "Top Gun: Maverick",
+    "year": 2022,
+    "genres": [
+      "Ação",
+      "Drama"
+    ],
+    "rating": 8.2,
+    "runtime": 130,
+    "director": "Joseph Kosinski",
+    "keywords": [
+      "coragem",
+      "nostalgia",
+      "amizade"
+    ],
+    "synopsis": "Maverick volta à escola de pilotos para treinar uma geração que não pediu a presença dele.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/n0YuM4f5lvGAP6MAW2kBIzugXnc.jpg"
+  },
+  {
+    "id": "black-panther",
+    "title": "Pantera Negra",
+    "originalTitle": "Black Panther",
+    "year": 2018,
+    "genres": [
+      "Ação",
+      "Ficção Científica"
+    ],
+    "rating": 7.3,
+    "runtime": 134,
+    "director": "Ryan Coogler",
+    "keywords": [
+      "super-heróis",
+      "poder",
+      "identidade"
+    ],
+    "synopsis": "O novo rei de Wakanda precisa decidir se a nação mais avançada do mundo continua escondida.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/uxzzxijgPIY7slzFvMotPv8wjKA.jpg"
+  },
+  {
+    "id": "avengers",
+    "title": "Os Vingadores",
+    "originalTitle": "The Avengers",
+    "year": 2012,
+    "genres": [
+      "Ação",
+      "Ficção Científica"
+    ],
+    "rating": 8,
+    "runtime": 143,
+    "director": "Joss Whedon",
+    "keywords": [
+      "super-heróis",
+      "aventura épica",
+      "amizade"
+    ],
+    "synopsis": "Heróis que não se suportam precisam dividir o mesmo lado quando um exército abre um portal sobre Nova York.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/RYMX2wcKCBAr24UyPD7xwmjaTn.jpg"
+  },
+  {
+    "id": "endgame",
+    "title": "Vingadores: Ultimato",
+    "originalTitle": "Avengers: Endgame",
+    "year": 2019,
+    "genres": [
+      "Ação",
+      "Aventura"
+    ],
+    "rating": 8.4,
+    "runtime": 181,
+    "director": "Anthony Russo, Joe Russo",
+    "keywords": [
+      "super-heróis",
+      "viagem no tempo",
+      "coragem"
+    ],
+    "synopsis": "O que sobrou dos Vingadores aposta numa última missão para desfazer o estalo.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/jtDv3lCnST0fZRvdYFwR5CVwK2x.jpg"
+  },
+  {
+    "id": "infinity-war",
+    "title": "Vingadores: Guerra Infinita",
+    "originalTitle": "Avengers: Infinity War",
+    "year": 2018,
+    "genres": [
+      "Ação",
+      "Aventura"
+    ],
+    "rating": 8.4,
+    "runtime": 149,
+    "director": "Anthony Russo, Joe Russo",
+    "keywords": [
+      "super-heróis",
+      "aventura épica",
+      "tensão"
+    ],
+    "synopsis": "Thanos sai coletando pedras enquanto heróis de todos os cantos tentam chegar antes.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/7WsyChQLEftFiDOVTGkv3hFpyyt.jpg"
+  },
+  {
+    "id": "iron-man",
+    "title": "Homem de Ferro",
+    "originalTitle": "Iron Man",
+    "year": 2008,
+    "genres": [
+      "Ação",
+      "Ficção Científica"
+    ],
+    "rating": 7.9,
+    "runtime": 126,
+    "director": "Jon Favreau",
+    "keywords": [
+      "super-heróis",
+      "identidade",
+      "poder"
+    ],
+    "synopsis": "Um fabricante de armas sequestrado constrói uma armadura e muda o que o nome Stark significa.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/78lPtwv72eTNqFW9COBYI0dWDJa.jpg"
+  },
+  {
+    "id": "spider-man-nwh",
+    "title": "Homem-Aranha: Sem Volta para Casa",
+    "originalTitle": "Spider-Man: No Way Home",
+    "year": 2021,
+    "genres": [
+      "Ação",
+      "Aventura"
+    ],
+    "rating": 8.2,
+    "runtime": 148,
+    "director": "Jon Watts",
+    "keywords": [
+      "super-heróis",
+      "identidade",
+      "amizade"
+    ],
+    "synopsis": "Peter pede um feitiço para recuperar o anonimato e rasga a fronteira entre universos.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/1g0dhYtq4irTY1GPXvft6k4YLjm.jpg"
+  },
+  {
+    "id": "logan",
+    "title": "Logan",
+    "originalTitle": "Logan",
+    "year": 2017,
+    "genres": [
+      "Ação",
+      "Drama"
+    ],
+    "rating": 8.1,
+    "runtime": 137,
+    "director": "James Mangold",
+    "keywords": [
+      "super-heróis",
+      "família",
+      "redenção"
+    ],
+    "synopsis": "Um Wolverine cansado atravessa um futuro sem mutantes para proteger uma menina com as garras dele.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/fnbjcRDYn6YviCcePDnGdyAkYsB.jpg"
+  },
+  {
+    "id": "deadpool",
+    "title": "Deadpool",
+    "originalTitle": "Deadpool",
+    "year": 2016,
+    "genres": [
+      "Ação",
+      "Comédia"
+    ],
+    "rating": 8,
+    "runtime": 108,
+    "director": "Tim Miller",
+    "keywords": [
+      "super-heróis",
+      "sátira",
+      "vingança"
+    ],
+    "synopsis": "Um mercenário à prova de balas quebra a quarta parede enquanto caça quem destruiu o rosto dele.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/3E53WEZJqP6aM84D8CckXx4pIHw.jpg"
+  },
+  {
+    "id": "thor-ragnarok",
+    "title": "Thor: Ragnarok",
+    "originalTitle": "Thor: Ragnarok",
+    "year": 2017,
+    "genres": [
+      "Ação",
+      "Comédia"
+    ],
+    "rating": 7.9,
+    "runtime": 130,
+    "director": "Taika Waititi",
+    "keywords": [
+      "super-heróis",
+      "sátira",
+      "família"
+    ],
+    "synopsis": "Sem o martelo e preso num planeta de gladiadores, Thor precisa impedir a irmã de apagar Asgard.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/rzRwTcFvttcN1ZpX2xv4j3tSdJu.jpg"
+  },
+  {
+    "id": "doctor-strange",
+    "title": "Doutor Estranho",
+    "originalTitle": "Doctor Strange",
+    "year": 2016,
+    "genres": [
+      "Ação",
+      "Fantasia"
+    ],
+    "rating": 7.5,
+    "runtime": 115,
+    "director": "Scott Derrickson",
+    "keywords": [
+      "super-heróis",
+      "magia",
+      "identidade"
+    ],
+    "synopsis": "Um cirurgião arrogante busca cura nas artes místicas e encontra uma guerra entre dimensões.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/xf8PbyQcR5ucXErmZNzdKR0s8ya.jpg"
+  },
+  {
+    "id": "wonder-woman",
+    "title": "Mulher-Maravilha",
+    "originalTitle": "Wonder Woman",
+    "year": 2017,
+    "genres": [
+      "Ação",
+      "Aventura"
+    ],
+    "rating": 7.3,
+    "runtime": 141,
+    "director": "Patty Jenkins",
+    "keywords": [
+      "super-heróis",
+      "guerra",
+      "coragem"
+    ],
+    "synopsis": "Diana deixa a ilha das amazonas e entra na Primeira Guerra certa de que pode acabar com ela.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/lTAmu88GzRysbbA85ib2KB1jLGg.jpg"
+  },
+  {
+    "id": "kill-bill",
+    "title": "Kill Bill: Volume 1",
+    "originalTitle": "Kill Bill: Vol. 1",
+    "year": 2003,
+    "genres": [
+      "Ação",
+      "Crime"
+    ],
+    "rating": 8.2,
+    "runtime": 111,
+    "director": "Quentin Tarantino",
+    "keywords": [
+      "vingança",
+      "tensão",
+      "coragem"
+    ],
+    "synopsis": "Uma noiva deixada para morrer acorda e começa a riscar, uma a uma, a lista de quem a traiu.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/v7TaX8kXMXs5yFFGR41guUDNcnB.jpg"
+  },
+  {
+    "id": "crouching-tiger",
+    "title": "O Tigre e o Dragão",
+    "originalTitle": "Crouching Tiger, Hidden Dragon",
+    "year": 2000,
+    "genres": [
+      "Ação",
+      "Drama"
+    ],
+    "rating": 7.9,
+    "runtime": 120,
+    "director": "Ang Lee",
+    "keywords": [
+      "aventura épica",
+      "amor",
+      "vingança"
+    ],
+    "synopsis": "Uma espada lendária circula entre guerreiros que voam sobre telhados e guardam amores não ditos.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/iNDVBFNz4XyYzM9Lwip6atSTFqf.jpg"
+  },
+  {
+    "id": "hero",
+    "title": "Herói",
+    "originalTitle": "Hero",
+    "year": 2002,
+    "genres": [
+      "Ação",
+      "Aventura"
+    ],
+    "rating": 7.9,
+    "runtime": 99,
+    "director": "Zhang Yimou",
+    "keywords": [
+      "aventura épica",
+      "poder",
+      "traição"
+    ],
+    "synopsis": "Um guerreiro sem nome conta ao rei como derrotou três assassinos, e cada versão muda de cor.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/1NBtOH3KPU9UUp1vzVHJ8qzdW88.jpg"
+  },
+  {
+    "id": "ip-man",
+    "title": "Ip Man: O Grande Mestre",
+    "originalTitle": "Ip Man",
+    "year": 2008,
+    "genres": [
+      "Ação",
+      "Drama"
+    ],
+    "rating": 8,
+    "runtime": 108,
+    "director": "Wilson Yip",
+    "keywords": [
+      "coragem",
+      "guerra",
+      "injustiça"
+    ],
+    "synopsis": "Um mestre de wing chun tenta proteger a família e a dignidade sob a ocupação de Foshan.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/9bUIrDKnesNbBL1nAl1nt7gtocE.jpg"
+  },
+  {
+    "id": "baby-driver",
+    "title": "Em Ritmo de Fuga",
+    "originalTitle": "Baby Driver",
+    "year": 2017,
+    "genres": [
+      "Ação",
+      "Crime"
+    ],
+    "rating": 7.5,
+    "runtime": 113,
+    "director": "Edgar Wright",
+    "keywords": [
+      "heist",
+      "música",
+      "tensão"
+    ],
+    "synopsis": "Um piloto de fuga que vive no compasso dos fones tenta sair do último trabalho.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/tYzFuYXmT8LOYASlFCkaPiAFAl0.jpg"
+  },
+  {
+    "id": "drive",
+    "title": "Drive",
+    "originalTitle": "Drive",
+    "year": 2011,
+    "genres": [
+      "Crime",
+      "Ação"
+    ],
+    "rating": 7.8,
+    "runtime": 100,
+    "director": "Nicolas Winding Refn",
+    "keywords": [
+      "tensão",
+      "vingança",
+      "identidade"
+    ],
+    "synopsis": "Um dublê silencioso dirige fugas à noite até um assalto dar errado e a violência chegar em casa.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/602vevIURmpDfzbnv5Ubi6wIkQm.jpg"
+  },
+  {
+    "id": "heat",
+    "title": "Fogo Contra Fogo",
+    "originalTitle": "Heat",
+    "year": 1995,
+    "genres": [
+      "Crime",
+      "Ação"
+    ],
+    "rating": 8.3,
+    "runtime": 170,
+    "director": "Michael Mann",
+    "keywords": [
+      "crime organizado",
+      "heist",
+      "tensão"
+    ],
+    "synopsis": "Um ladrão meticuloso e um detetive obcecado se reconhecem dos dois lados do mesmo assalto.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/umSVjVdbVwtx5ryCA2QXL44Durm.jpg"
+  },
+  {
+    "id": "godfather",
+    "title": "O Poderoso Chefão",
+    "originalTitle": "The Godfather",
+    "year": 1972,
+    "genres": [
+      "Crime",
+      "Drama"
+    ],
+    "rating": 9.2,
+    "runtime": 175,
+    "director": "Francis Ford Coppola",
+    "keywords": [
+      "crime organizado",
+      "família",
+      "poder"
+    ],
+    "synopsis": "O patriarca de uma família mafiosa passa o comando ao filho que menos queria herdar o trono.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/3bhkrj58Vtu7enYsRolD1fZdja1.jpg"
+  },
+  {
+    "id": "godfather-2",
+    "title": "O Poderoso Chefão II",
+    "originalTitle": "The Godfather Part II",
+    "year": 1974,
+    "genres": [
+      "Crime",
+      "Drama"
+    ],
+    "rating": 9,
+    "runtime": 202,
+    "director": "Francis Ford Coppola",
+    "keywords": [
+      "crime organizado",
+      "família",
+      "traição"
+    ],
+    "synopsis": "A ascensão do pai e a solidão do filho correm em paralelo enquanto a família cresce e apodrece.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/8a1lJs7mFyGhGhZZDT1azJUoQiZ.jpg"
+  },
+  {
+    "id": "pulp-fiction",
+    "title": "Pulp Fiction: Tempo de Violência",
+    "originalTitle": "Pulp Fiction",
+    "year": 1994,
+    "genres": [
+      "Crime",
+      "Drama"
+    ],
+    "rating": 8.9,
+    "runtime": 154,
+    "director": "Quentin Tarantino",
+    "keywords": [
+      "crime organizado",
+      "sátira",
+      "tensão"
+    ],
+    "synopsis": "Histórias de gângsteres, boxeadores e um relógio se cruzam fora de ordem numa Los Angeles pop.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/vQWk5YBFWF4bZaofAbv0tShwBvQ.jpg"
+  },
+  {
+    "id": "fight-club",
+    "title": "Clube da Luta",
+    "originalTitle": "Fight Club",
+    "year": 1999,
+    "genres": [
+      "Drama",
+      "Suspense"
+    ],
+    "rating": 8.8,
+    "runtime": 139,
+    "director": "David Fincher",
+    "keywords": [
+      "identidade",
+      "sátira",
+      "tensão"
+    ],
+    "synopsis": "Um homem insone encontra um vendedor de sabão e um porão onde estranhos batem uns nos outros.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/jSziioSwPVrOy9Yow3XhWIBDjq1.jpg"
+  },
+  {
+    "id": "goodfellas",
+    "title": "Os Bons Companheiros",
+    "originalTitle": "Goodfellas",
+    "year": 1990,
+    "genres": [
+      "Crime",
+      "Drama"
+    ],
+    "rating": 8.7,
+    "runtime": 146,
+    "director": "Martin Scorsese",
+    "keywords": [
+      "crime organizado",
+      "traição",
+      "poder"
+    ],
+    "synopsis": "Henry Hill conta, de dentro, como a vida de mafioso parece um privilégio até deixar de ser.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/9OkCLM73MIU2CrKZbqiT8Ln1wY2.jpg"
+  },
+  {
+    "id": "silence",
+    "title": "O Silêncio dos Inocentes",
+    "originalTitle": "The Silence of the Lambs",
+    "year": 1991,
+    "genres": [
+      "Crime",
+      "Suspense"
+    ],
+    "rating": 8.6,
+    "runtime": 118,
+    "director": "Jonathan Demme",
+    "keywords": [
+      "investigação",
+      "terror psicológico",
+      "assassinato"
+    ],
+    "synopsis": "Uma trainee do FBI procura um serial killer com a ajuda do psiquiatra canibal que ela teme.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/uS9m8OBk1A8eM9I042bx8XXpqAq.jpg"
+  },
+  {
+    "id": "se7en",
+    "title": "Seven: Os Sete Crimes Capitais",
+    "originalTitle": "Se7en",
+    "year": 1995,
+    "genres": [
+      "Crime",
+      "Suspense"
+    ],
+    "rating": 8.6,
+    "runtime": 127,
+    "director": "David Fincher",
+    "keywords": [
+      "investigação",
+      "assassinato",
+      "tensão"
+    ],
+    "synopsis": "Dois detetives seguem um criminoso que encena cada morte como um dos pecados capitais.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/191nKfP0ehp3uIvWqgPbFmI4lv9.jpg"
+  },
+  {
+    "id": "usual-suspects",
+    "title": "Os Suspeitos",
+    "originalTitle": "The Usual Suspects",
+    "year": 1995,
+    "genres": [
+      "Crime",
+      "Suspense"
+    ],
+    "rating": 8.5,
+    "runtime": 106,
+    "director": "Bryan Singer",
+    "keywords": [
+      "crime organizado",
+      "investigação",
+      "traição"
+    ],
+    "synopsis": "Cinco criminosos são reunidos numa delegacia e um sobrevivente tenta explicar o massacre que veio depois.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/99X2SgyFunJFXGAYnDv3sb9pnUD.jpg"
+  },
+  {
+    "id": "departed",
+    "title": "Os Infiltrados",
+    "originalTitle": "The Departed",
+    "year": 2006,
+    "genres": [
+      "Crime",
+      "Suspense"
+    ],
+    "rating": 8.5,
+    "runtime": 151,
+    "director": "Martin Scorsese",
+    "keywords": [
+      "crime organizado",
+      "traição",
+      "tensão"
+    ],
+    "synopsis": "Um policial infiltrado e um criminoso na polícia caçam um ao outro dentro da mesma cidade.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/aqfeqtqnuCk2zCG7QxVkvm7kf1O.jpg"
+  },
+  {
+    "id": "shutter-island",
+    "title": "Ilha do Medo",
+    "originalTitle": "Shutter Island",
+    "year": 2010,
+    "genres": [
+      "Suspense",
+      "Drama"
+    ],
+    "rating": 8.2,
+    "runtime": 138,
+    "director": "Martin Scorsese",
+    "keywords": [
+      "investigação",
+      "terror psicológico",
+      "identidade"
+    ],
+    "synopsis": "Dois marechais desembarcam num hospital psiquiátrico numa ilha para achar uma paciente desaparecida.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/nrmXQ0zcZUL8jFLrakWc90IR8z9.jpg"
+  },
+  {
+    "id": "gone-girl",
+    "title": "Garota Exemplar",
+    "originalTitle": "Gone Girl",
+    "year": 2014,
+    "genres": [
+      "Suspense",
+      "Drama"
+    ],
+    "rating": 8.1,
+    "runtime": 149,
+    "director": "David Fincher",
+    "keywords": [
+      "investigação",
+      "traição",
+      "tensão"
+    ],
+    "synopsis": "O desaparecimento de uma esposa vira espetáculo, e o marido percebe que o casamento era um roteiro.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/ts996lKsxvjkO2yiYG0ht4qAicO.jpg"
+  },
+  {
+    "id": "prisoners",
+    "title": "Prisioneiros",
+    "originalTitle": "Prisoners",
+    "year": 2013,
+    "genres": [
+      "Crime",
+      "Suspense"
+    ],
+    "rating": 8.1,
+    "runtime": 153,
+    "director": "Denis Villeneuve",
+    "keywords": [
+      "investigação",
+      "tensão",
+      "família"
+    ],
+    "synopsis": "Duas meninas somem no Dia de Ação de Graças e um pai decide não esperar pela polícia.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/uhviyknTT5cEQXbn6vWIqfM4vGm.jpg"
+  },
+  {
+    "id": "zodiac",
+    "title": "Zodíaco",
+    "originalTitle": "Zodiac",
+    "year": 2007,
+    "genres": [
+      "Crime",
+      "Suspense"
+    ],
+    "rating": 7.7,
+    "runtime": 157,
+    "director": "David Fincher",
+    "keywords": [
+      "investigação",
+      "assassinato",
+      "tensão"
+    ],
+    "synopsis": "Um cartunista e dois jornalistas passam anos atrás de um assassino que transforma o medo em correspondência.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/6YmeO4pB7XTh8P8F960O1uA14JO.jpg"
+  },
+  {
+    "id": "nightcrawler",
+    "title": "O Abutre",
+    "originalTitle": "Nightcrawler",
+    "year": 2014,
+    "genres": [
+      "Crime",
+      "Suspense"
+    ],
+    "rating": 7.8,
+    "runtime": 117,
+    "director": "Dan Gilroy",
+    "keywords": [
+      "tensão",
+      "poder",
+      "sátira"
+    ],
+    "synopsis": "Um homem sem escrúpulos filma tragédias noturnas e descobre que a pior imagem vende mais.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/j9HrX8f7GbZQm1BrBiR40uFQZSb.jpg"
+  },
+  {
+    "id": "scarface",
+    "title": "Scarface",
+    "originalTitle": "Scarface",
+    "year": 1983,
+    "genres": [
+      "Crime",
+      "Drama"
+    ],
+    "rating": 8.3,
+    "runtime": 170,
+    "director": "Brian De Palma",
+    "keywords": [
+      "crime organizado",
+      "poder",
+      "vingança"
+    ],
+    "synopsis": "Um refugiado cubano sobe no tráfico de Miami até o excesso virar o próprio império.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/iQ5ztdjvteGeboxtmRdXEChJOHh.jpg"
+  },
+  {
+    "id": "irishman",
+    "title": "O Irlandês",
+    "originalTitle": "The Irishman",
+    "year": 2019,
+    "genres": [
+      "Crime",
+      "Drama"
+    ],
+    "rating": 7.8,
+    "runtime": 209,
+    "director": "Martin Scorsese",
+    "keywords": [
+      "crime organizado",
+      "traição",
+      "história real"
+    ],
+    "synopsis": "Um caminhoneiro relembra décadas de serviços para a máfia e a amizade que ele mesmo apagou.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/mbm8k3GFhXS0ROd9AD1gqYbIFbM.jpg"
+  },
+  {
+    "id": "taxi-driver",
+    "title": "Taxi Driver",
+    "originalTitle": "Taxi Driver",
+    "year": 1976,
+    "genres": [
+      "Crime",
+      "Drama"
+    ],
+    "rating": 8.2,
+    "runtime": 114,
+    "director": "Martin Scorsese",
+    "keywords": [
+      "identidade",
+      "tensão",
+      "vingança"
+    ],
+    "synopsis": "Um taxista insone dirige por Nova York à noite e decide limpar a cidade do jeito dele.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/ekstpH614fwDX8DUln1a2Opz0N8.jpg"
+  },
+  {
+    "id": "reservoir",
+    "title": "Cães de Aluguel",
+    "originalTitle": "Reservoir Dogs",
+    "year": 1992,
+    "genres": [
+      "Crime",
+      "Suspense"
+    ],
+    "rating": 8.3,
+    "runtime": 99,
+    "director": "Quentin Tarantino",
+    "keywords": [
+      "heist",
+      "traição",
+      "tensão"
+    ],
+    "synopsis": "Depois de um assalto fracassado, os sobreviventes tentam descobrir quem entregou o grupo.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/xi8Iu6qyTfyZVDVy60raIOYJJmk.jpg"
+  },
+  {
+    "id": "django",
+    "title": "Django Livre",
+    "originalTitle": "Django Unchained",
+    "year": 2012,
+    "genres": [
+      "Drama",
+      "Aventura"
+    ],
+    "rating": 8.4,
+    "runtime": 165,
+    "director": "Quentin Tarantino",
+    "keywords": [
+      "vingança",
+      "injustiça",
+      "coragem"
+    ],
+    "synopsis": "Um homem escravizado vira caçador de recompensas para resgatar a mulher que lhe foi tirada.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/7oWY8VDWW7thTzWh3OKYRkWUlD5.jpg"
+  },
+  {
+    "id": "basterds",
+    "title": "Bastardos Inglórios",
+    "originalTitle": "Inglourious Basterds",
+    "year": 2009,
+    "genres": [
+      "Aventura",
+      "Drama"
+    ],
+    "rating": 8.3,
+    "runtime": 153,
+    "director": "Quentin Tarantino",
+    "keywords": [
+      "guerra",
+      "vingança",
+      "tensão"
+    ],
+    "synopsis": "Na França ocupada, um plano de cinema e um esquadrão judeu miram os mesmos oficiais nazistas.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/aupnPtagH9JVBuMrGEanf4iqXEQ.jpg"
+  },
+  {
+    "id": "once-upon",
+    "title": "Era Uma Vez em... Hollywood",
+    "originalTitle": "Once Upon a Time in Hollywood",
+    "year": 2019,
+    "genres": [
+      "Comédia",
+      "Drama"
+    ],
+    "rating": 7.6,
+    "runtime": 161,
+    "director": "Quentin Tarantino",
+    "keywords": [
+      "nostalgia",
+      "amizade",
+      "tensão"
+    ],
+    "synopsis": "Um ator em baixa e o dublê dele atravessam o crepúsculo de Hollywood em 1969.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/8j58iEBw9pOXFD2L0nt0ZXeHviB.jpg"
+  },
+  {
+    "id": "memento",
+    "title": "Amnésia",
+    "originalTitle": "Memento",
+    "year": 2000,
+    "genres": [
+      "Suspense",
+      "Drama"
+    ],
+    "rating": 8.4,
+    "runtime": 113,
+    "director": "Christopher Nolan",
+    "keywords": [
+      "investigação",
+      "identidade",
+      "vingança"
+    ],
+    "synopsis": "Um homem sem memória de curto prazo usa tatuagens e polaroides para caçar o assassino da esposa.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/nzlv62aC0octS5AklAiWpXLX9Z0.jpg"
+  },
+  {
+    "id": "prestige",
+    "title": "O Grande Truque",
+    "originalTitle": "The Prestige",
+    "year": 2006,
+    "genres": [
+      "Drama",
+      "Suspense"
+    ],
+    "rating": 8.5,
+    "runtime": 130,
+    "director": "Christopher Nolan",
+    "keywords": [
+      "tensão",
+      "traição",
+      "identidade"
+    ],
+    "synopsis": "Dois mágicos rivais dedicam a vida a descobrir o truque um do outro, custe o que custar.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/Ag2B2KHKQPukjH7WutmgnnSNurZ.jpg"
+  },
+  {
+    "id": "shawshank",
+    "title": "Um Sonho de Liberdade",
+    "originalTitle": "The Shawshank Redemption",
+    "year": 1994,
+    "genres": [
+      "Drama"
+    ],
+    "rating": 9.3,
+    "runtime": 142,
+    "director": "Frank Darabont",
+    "keywords": [
+      "esperança",
+      "amizade",
+      "injustiça"
+    ],
+    "synopsis": "Condenado por um crime que não cometeu, um banqueiro aprende a sobreviver — e a cavar uma saída — dentro de Shawshank.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/9cqNxx0GxF0bflZmeSMuL5tnGzr.jpg"
+  },
+  {
+    "id": "forrest-gump",
+    "title": "Forrest Gump: O Contador de Histórias",
+    "originalTitle": "Forrest Gump",
+    "year": 1994,
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "rating": 8.8,
+    "runtime": 142,
+    "director": "Robert Zemeckis",
+    "keywords": [
+      "história real",
+      "amor",
+      "esperança"
+    ],
+    "synopsis": "Um homem simples atravessa décadas da história americana sem nunca deixar de correr atrás de Jenny.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/Cw4hIUIAmSYfK9QfaUW5igp9La.jpg"
+  },
+  {
+    "id": "schindler",
+    "title": "A Lista de Schindler",
+    "originalTitle": "Schindler's List",
+    "year": 1993,
+    "genres": [
+      "Drama"
+    ],
+    "rating": 9,
+    "runtime": 195,
+    "director": "Steven Spielberg",
+    "keywords": [
+      "guerra",
+      "história real",
+      "coragem"
+    ],
+    "synopsis": "Um industrial alemão usa a própria fábrica para tirar centenas de judeus do caminho do Holocausto.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/sF1U4EUQS8YHUYjNl3pMGNIQyr0.jpg"
+  },
+  {
+    "id": "green-mile",
+    "title": "À Espera de um Milagre",
+    "originalTitle": "The Green Mile",
+    "year": 1999,
+    "genres": [
+      "Drama",
+      "Fantasia"
+    ],
+    "rating": 8.6,
+    "runtime": 189,
+    "director": "Frank Darabont",
+    "keywords": [
+      "injustiça",
+      "redenção",
+      "sobrenatural"
+    ],
+    "synopsis": "No corredor da morte, um carcereiro conhece um condenado gigante com um dom que não cabe na cela.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/8VG8fDNiy50H4FedGwdSVUPoaJe.jpg"
+  },
+  {
+    "id": "whiplash",
+    "title": "Whiplash: Em Busca da Perfeição",
+    "originalTitle": "Whiplash",
+    "year": 2014,
+    "genres": [
+      "Drama"
+    ],
+    "rating": 8.5,
+    "runtime": 107,
+    "director": "Damien Chazelle",
+    "keywords": [
+      "música",
+      "poder",
+      "tensão"
+    ],
+    "synopsis": "Um baterista jovem entra na mira de um maestro que acredita que a grandeza só nasce do medo.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/7fn624j5lj3xTme2SgiLCeuedmO.jpg"
+  },
+  {
+    "id": "social-network",
+    "title": "A Rede Social",
+    "originalTitle": "The Social Network",
+    "year": 2010,
+    "genres": [
+      "Drama"
+    ],
+    "rating": 7.8,
+    "runtime": 120,
+    "director": "David Fincher",
+    "keywords": [
+      "traição",
+      "poder",
+      "amizade"
+    ],
+    "synopsis": "A criação do Facebook vira um processo: amizade, código e ego disputam de quem é a rede.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/n0ybibhJtQ5icDqTp8eRytcIHJx.jpg"
+  },
+  {
+    "id": "oppenheimer",
+    "title": "Oppenheimer",
+    "originalTitle": "Oppenheimer",
+    "year": 2023,
+    "genres": [
+      "Drama"
+    ],
+    "rating": 8.3,
+    "runtime": 180,
+    "director": "Christopher Nolan",
+    "keywords": [
+      "história real",
+      "guerra",
+      "poder"
+    ],
+    "synopsis": "O físico que liderou a bomba atômica enfrenta o peso do que construiu e do país que passou a temê-lo.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/8Gxv8gSFCU0XGDykEGv7zR1n2ua.jpg"
+  },
+  {
+    "id": "good-will",
+    "title": "Gênio Indomável",
+    "originalTitle": "Good Will Hunting",
+    "year": 1997,
+    "genres": [
+      "Drama"
+    ],
+    "rating": 8.3,
+    "runtime": 126,
+    "director": "Gus Van Sant",
+    "keywords": [
+      "identidade",
+      "amizade",
+      "coming of age"
+    ],
+    "synopsis": "Um zelador do MIT resolve teoremas no quadro e resiste a qualquer um que tente enxergar o talento dele.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/z2FnLKpFi1HPO7BEJxdkv6hpJSU.jpg"
+  },
+  {
+    "id": "twelve-angry",
+    "title": "12 Homens e uma Sentença",
+    "originalTitle": "12 Angry Men",
+    "year": 1957,
+    "genres": [
+      "Drama",
+      "Crime"
+    ],
+    "rating": 9,
+    "runtime": 96,
+    "director": "Sidney Lumet",
+    "keywords": [
+      "injustiça",
+      "investigação",
+      "coragem"
+    ],
+    "synopsis": "Numa sala quente, um jurado pede aos outros onze que olhem de novo para um veredito fácil demais.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/zhG3vKWyDRaZYoaww1UVAi29T9h.jpg"
+  },
+  {
+    "id": "pianist",
+    "title": "O Pianista",
+    "originalTitle": "The Pianist",
+    "year": 2002,
+    "genres": [
+      "Drama"
+    ],
+    "rating": 8.5,
+    "runtime": 150,
+    "director": "Roman Polanski",
+    "keywords": [
+      "guerra",
+      "história real",
+      "música"
+    ],
+    "synopsis": "Um pianista judeu sobrevive ao gueto de Varsóvia escondido, com a música como única bagagem.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/2hFvxCCWrTmCYwfy7yum0GKRi3Y.jpg"
+  },
+  {
+    "id": "life-beautiful",
+    "title": "A Vida é Bela",
+    "originalTitle": "Life Is Beautiful",
+    "year": 1997,
+    "genres": [
+      "Drama",
+      "Comédia"
+    ],
+    "rating": 8.6,
+    "runtime": 116,
+    "director": "Roberto Benigni",
+    "keywords": [
+      "guerra",
+      "família",
+      "esperança"
+    ],
+    "synopsis": "Um pai transforma um campo de concentração num jogo inventado para proteger o filho do horror.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/74hLDKjD5aGYOotO6esUVaeISa2.jpg"
+  },
+  {
+    "id": "saving-ryan",
+    "title": "O Resgate do Soldado Ryan",
+    "originalTitle": "Saving Private Ryan",
+    "year": 1998,
+    "genres": [
+      "Drama",
+      "Ação"
+    ],
+    "rating": 8.6,
+    "runtime": 169,
+    "director": "Steven Spielberg",
+    "keywords": [
+      "guerra",
+      "coragem",
+      "história real"
+    ],
+    "synopsis": "Depois do Dia D, um pelotão atravessa a França ocupada para trazer para casa o último filho de uma mãe.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/uqx37cS8cpHg8U35f9U5IBlrCV3.jpg"
+  },
+  {
+    "id": "1917",
+    "title": "1917",
+    "originalTitle": "1917",
+    "year": 2019,
+    "genres": [
+      "Drama",
+      "Ação"
+    ],
+    "rating": 8.2,
+    "runtime": 119,
+    "director": "Sam Mendes",
+    "keywords": [
+      "guerra",
+      "coragem",
+      "tensão"
+    ],
+    "synopsis": "Dois soldados britânicos cruzam a terra de ninguém com uma mensagem que pode impedir um massacre.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/iZf0KyrE25z1sage4SYFLCCrMi9.jpg"
+  },
+  {
+    "id": "cidade-de-deus",
+    "title": "Cidade de Deus",
+    "originalTitle": "City of God",
+    "year": 2002,
+    "genres": [
+      "Crime",
+      "Drama"
+    ],
+    "rating": 8.6,
+    "runtime": 130,
+    "director": "Fernando Meirelles, Kátia Lund",
+    "keywords": [
+      "crime organizado",
+      "injustiça",
+      "coming of age"
+    ],
+    "synopsis": "No Rio dos anos 60 e 70, um garoto com uma câmera vê a favela ser tomada pelo tráfico.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/k7eYdWvhYQyRQoU2TB2A2Xu2TfD.jpg"
+  },
+  {
+    "id": "central-brasil",
+    "title": "Central do Brasil",
+    "originalTitle": "Central Station",
+    "year": 1998,
+    "genres": [
+      "Drama"
+    ],
+    "rating": 8,
+    "runtime": 113,
+    "director": "Walter Salles",
+    "keywords": [
+      "família",
+      "esperança",
+      "amizade"
+    ],
+    "synopsis": "Uma ex-professora que escreve cartas na estação acompanha um menino pelo interior atrás do pai.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/zJvp7XjQ2LhPbDVYhFXyucs40vR.jpg"
+  },
+  {
+    "id": "tropa",
+    "title": "Tropa de Elite",
+    "originalTitle": "Elite Squad",
+    "year": 2007,
+    "genres": [
+      "Ação",
+      "Crime"
+    ],
+    "rating": 8,
+    "runtime": 115,
+    "director": "José Padilha",
+    "keywords": [
+      "crime organizado",
+      "poder",
+      "tensão"
+    ],
+    "synopsis": "O capitão Nascimento procura um substituto no BOPE enquanto o Rio se prepara para a visita do papa.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/lwIXz785N2fXi8hsBr1IXciFlkM.jpg"
+  },
+  {
+    "id": "tropa-2",
+    "title": "Tropa de Elite 2: O Inimigo Agora é Outro",
+    "originalTitle": "Elite Squad: The Enemy Within",
+    "year": 2010,
+    "genres": [
+      "Ação",
+      "Crime"
+    ],
+    "rating": 8,
+    "runtime": 115,
+    "director": "José Padilha",
+    "keywords": [
+      "poder",
+      "injustiça",
+      "crime organizado"
+    ],
+    "synopsis": "Nascimento sobe na estrutura de segurança e descobre que o sistema é maior do que o morro.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/c7yCrf3PTSdp6RMGktZQhzFcFFM.jpg"
+  },
+  {
+    "id": "auto-compadecida",
+    "title": "O Auto da Compadecida",
+    "originalTitle": "A Dog's Will",
+    "year": 2000,
+    "genres": [
+      "Comédia",
+      "Aventura"
+    ],
+    "rating": 8.6,
+    "runtime": 104,
+    "director": "Guel Arraes",
+    "keywords": [
+      "sátira",
+      "amizade",
+      "esperança"
+    ],
+    "synopsis": "João Grilo e Chicó se viram no sertão com mentiras milagrosas até precisarem dar explicações no juízo final.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/z9Au9XtK0ARzkKGsZCzMkmKgMPf.jpg"
+  },
+  {
+    "id": "bacurau",
+    "title": "Bacurau",
+    "originalTitle": "Bacurau",
+    "year": 2019,
+    "genres": [
+      "Drama",
+      "Suspense"
+    ],
+    "rating": 7.4,
+    "runtime": 131,
+    "director": "Kleber Mendonça Filho, Juliano Dornelles",
+    "keywords": [
+      "tensão",
+      "vingança",
+      "injustiça"
+    ],
+    "synopsis": "Um povoado do sertão some do mapa e precisa entender quem chegou atirando.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/tBa4zMGzZUco26XT3WfZZCwQ76i.jpg"
+  },
+  {
+    "id": "que-horas",
+    "title": "Que Horas Ela Volta?",
+    "originalTitle": "The Second Mother",
+    "year": 2015,
+    "genres": [
+      "Drama"
+    ],
+    "rating": 7.8,
+    "runtime": 112,
+    "director": "Anna Muylaert",
+    "keywords": [
+      "família",
+      "injustiça",
+      "identidade"
+    ],
+    "synopsis": "A filha de uma empregada doméstica chega a São Paulo e bagunça as regras silenciosas da casa.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/u1tDQun2iJAzersd94S8P47WEOL.jpg"
+  },
+  {
+    "id": "ainda-estou-aqui",
+    "title": "Ainda Estou Aqui",
+    "originalTitle": "I'm Still Here",
+    "year": 2024,
+    "genres": [
+      "Drama"
+    ],
+    "rating": 8.2,
+    "runtime": 137,
+    "director": "Walter Salles",
+    "keywords": [
+      "história real",
+      "família",
+      "coragem"
+    ],
+    "synopsis": "Eunice Paiva reconstrói a família depois que a ditadura leva o marido e finge que ele nunca existiu.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/gZnsMbhCvhzAQlKaVpeFRHYjGyb.jpg"
+  },
+  {
+    "id": "parasite",
+    "title": "Parasita",
+    "originalTitle": "Parasite",
+    "year": 2019,
+    "genres": [
+      "Drama",
+      "Suspense"
+    ],
+    "rating": 8.5,
+    "runtime": 132,
+    "director": "Bong Joon-ho",
+    "keywords": [
+      "injustiça",
+      "família",
+      "tensão"
+    ],
+    "synopsis": "Uma família inteira se infiltra na casa de ricos e descobre que o porão também tem moradores.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/7IiTTgloJzvGI1TAYymCfbfl3vT.jpg"
+  },
+  {
+    "id": "oldboy",
+    "title": "Oldboy",
+    "originalTitle": "Oldboy",
+    "year": 2003,
+    "genres": [
+      "Ação",
+      "Suspense"
+    ],
+    "rating": 8.4,
+    "runtime": 120,
+    "director": "Park Chan-wook",
+    "keywords": [
+      "vingança",
+      "identidade",
+      "tensão"
+    ],
+    "synopsis": "Preso sem explicação por quinze anos, um homem sai com uma única pista e fome de resposta.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/pWDtjs568ZfOTMbURQBYuT4Qxka.jpg"
+  },
+  {
+    "id": "memories",
+    "title": "Memórias de um Assassino",
+    "originalTitle": "Memories of Murder",
+    "year": 2003,
+    "genres": [
+      "Crime",
+      "Drama"
+    ],
+    "rating": 8.1,
+    "runtime": 131,
+    "director": "Bong Joon-ho",
+    "keywords": [
+      "investigação",
+      "assassinato",
+      "injustiça"
+    ],
+    "synopsis": "Detetives do interior da Coreia caçam um assassino em série com mais intuição do que método.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/jcgUjx1QcupGzjntTVlnQ15lHqy.jpg"
+  },
+  {
+    "id": "ford-ferrari",
+    "title": "Ford vs Ferrari",
+    "originalTitle": "Ford v Ferrari",
+    "year": 2019,
+    "genres": [
+      "Drama",
+      "Ação"
+    ],
+    "rating": 8.1,
+    "runtime": 152,
+    "director": "James Mangold",
+    "keywords": [
+      "esportes",
+      "amizade",
+      "coragem"
+    ],
+    "synopsis": "Carroll Shelby e Ken Miles tentam construir um carro capaz de quebrar a hegemonia da Ferrari em Le Mans.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/dR1Ju50iudrOh3YgfwkAU1g2HZe.jpg"
+  },
+  {
+    "id": "no-country",
+    "title": "Onde os Fracos Não Têm Vez",
+    "originalTitle": "No Country for Old Men",
+    "year": 2007,
+    "genres": [
+      "Crime",
+      "Suspense"
+    ],
+    "rating": 8.2,
+    "runtime": 122,
+    "director": "Joel Coen, Ethan Coen",
+    "keywords": [
+      "tensão",
+      "crime organizado",
+      "sobrevivência"
+    ],
+    "synopsis": "Um caçador encontra uma mala de dinheiro no deserto e um assassino impossível de negociar sai atrás dele.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/6d5XOczc226jECq0LIX0siKtgHR.jpg"
+  },
+  {
+    "id": "superbad",
+    "title": "Superbad: É Hoje",
+    "originalTitle": "Superbad",
+    "year": 2007,
+    "genres": [
+      "Comédia"
+    ],
+    "rating": 7.6,
+    "runtime": 113,
+    "director": "Greg Mottola",
+    "keywords": [
+      "coming of age",
+      "amizade",
+      "escola"
+    ],
+    "synopsis": "Dois melhores amigos tentam chegar a uma festa com bebida e coragem antes que o colégio acabe.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/ek8e8txUyUwd2BNqj6lFEerJfbq.jpg"
+  },
+  {
+    "id": "hangover",
+    "title": "Se Beber, Não Case!",
+    "originalTitle": "The Hangover",
+    "year": 2009,
+    "genres": [
+      "Comédia"
+    ],
+    "rating": 7.7,
+    "runtime": 100,
+    "director": "Todd Phillips",
+    "keywords": [
+      "amizade",
+      "sátira",
+      "tensão"
+    ],
+    "synopsis": "Três amigos acordam em Las Vegas sem o noivo e sem memória da noite que o fez sumir.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/A0uS9rHR56FeBtpjVki16M5xxSW.jpg"
+  },
+  {
+    "id": "groundhog",
+    "title": "Feitiço do Tempo",
+    "originalTitle": "Groundhog Day",
+    "year": 1993,
+    "genres": [
+      "Comédia",
+      "Fantasia"
+    ],
+    "rating": 8,
+    "runtime": 101,
+    "director": "Harold Ramis",
+    "keywords": [
+      "viagem no tempo",
+      "redenção",
+      "amor"
+    ],
+    "synopsis": "Um apresentador egocêntrico fica preso no mesmo dia até aprender a viver melhor aquela terça-feira.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/gCgt1WARPZaXnq523ySQEUKinCs.jpg"
+  },
+  {
+    "id": "budapest",
+    "title": "O Grande Hotel Budapeste",
+    "originalTitle": "The Grand Budapest Hotel",
+    "year": 2014,
+    "genres": [
+      "Comédia",
+      "Aventura"
+    ],
+    "rating": 8.1,
+    "runtime": 99,
+    "director": "Wes Anderson",
+    "keywords": [
+      "amizade",
+      "heist",
+      "nostalgia"
+    ],
+    "synopsis": "Um concierge lendário e o jovem lobby boy dele se metem numa herança, um quadro roubado e uma perseguição.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/eWdyYQreja6JGCzqHWXpWHDrrPo.jpg"
+  },
+  {
+    "id": "little-miss",
+    "title": "Pequena Miss Sunshine",
+    "originalTitle": "Little Miss Sunshine",
+    "year": 2006,
+    "genres": [
+      "Comédia",
+      "Drama"
+    ],
+    "rating": 7.8,
+    "runtime": 102,
+    "director": "Jonathan Dayton, Valerie Faris",
+    "keywords": [
+      "família",
+      "coming of age",
+      "esperança"
+    ],
+    "synopsis": "Uma família disfuncional atravessa o país numa kombi amarela para um concurso de beleza infantil.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/niNdhTpPHSgw22tK0PLjQMV640v.jpg"
+  },
+  {
+    "id": "jojo",
+    "title": "Jojo Rabbit",
+    "originalTitle": "Jojo Rabbit",
+    "year": 2019,
+    "genres": [
+      "Comédia",
+      "Drama"
+    ],
+    "rating": 7.9,
+    "runtime": 108,
+    "director": "Taika Waititi",
+    "keywords": [
+      "guerra",
+      "coming of age",
+      "coragem"
+    ],
+    "synopsis": "Um menino da Juventude Hitlerista descobre uma garota judia escondida na casa e o amigo imaginário começa a falhar.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/1mqL7VG4Ix8wmxwypmCA1HTHBky.jpg"
+  },
+  {
+    "id": "intouchables",
+    "title": "Intocáveis",
+    "originalTitle": "The Intouchables",
+    "year": 2011,
+    "genres": [
+      "Comédia",
+      "Drama"
+    ],
+    "rating": 8.5,
+    "runtime": 112,
+    "director": "Olivier Nakache, Éric Toledano",
+    "keywords": [
+      "amizade",
+      "esperança",
+      "música"
+    ],
+    "synopsis": "Um milionário tetraplégico contrata um cuidador de subúrbio e os dois reinventam a rotina um do outro.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/1QU7HKgsQbGpzsJbJK4pAVQV9F5.jpg"
+  },
+  {
+    "id": "mean-girls",
+    "title": "Meninas Malvadas",
+    "originalTitle": "Mean Girls",
+    "year": 2004,
+    "genres": [
+      "Comédia"
+    ],
+    "rating": 7.1,
+    "runtime": 97,
+    "director": "Mark Waters",
+    "keywords": [
+      "escola",
+      "sátira",
+      "amizade"
+    ],
+    "synopsis": "A novata Cady entra no grupo mais temido do colégio e descobre que o regulamento é uma arma.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/2ZkuQXvVhh45uSvkBej4S7Ix1NJ.jpg"
+  },
+  {
+    "id": "home-alone",
+    "title": "Esqueceram de Mim",
+    "originalTitle": "Home Alone",
+    "year": 1990,
+    "genres": [
+      "Comédia"
+    ],
+    "rating": 7.7,
+    "runtime": 103,
+    "director": "Chris Columbus",
+    "keywords": [
+      "família",
+      "sátira",
+      "tensão"
+    ],
+    "synopsis": "Esquecido em casa no Natal, Kevin monta armadilhas quando dois ladrões escolhem a casa errada.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/onTSipZ8R3bliBdKfPtsDuHTdlL.jpg"
+  },
+  {
+    "id": "ghostbusters",
+    "title": "Os Caça-Fantasmas",
+    "originalTitle": "Ghostbusters",
+    "year": 1984,
+    "genres": [
+      "Comédia",
+      "Fantasia"
+    ],
+    "rating": 7.8,
+    "runtime": 105,
+    "director": "Ivan Reitman",
+    "keywords": [
+      "sobrenatural",
+      "sátira",
+      "amizade"
+    ],
+    "synopsis": "Três cientistas demitidos abrem uma firma para capturar fantasmas bem na hora em que Nova York transborda deles.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/7E8nLijS9AwwUEPu2oFYOVKhdFA.jpg"
+  },
+  {
+    "id": "hot-fuzz",
+    "title": "Chumbo Grosso",
+    "originalTitle": "Hot Fuzz",
+    "year": 2007,
+    "genres": [
+      "Ação",
+      "Comédia"
+    ],
+    "rating": 7.8,
+    "runtime": 121,
+    "director": "Edgar Wright",
+    "keywords": [
+      "sátira",
+      "investigação",
+      "amizade"
+    ],
+    "synopsis": "O melhor policial de Londres é transferido para um vilarejo perfeito demais para ser honesto.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/zPib4ukTSdXvHP9pxGkFCe34f3y.jpg"
+  },
+  {
+    "id": "shaun",
+    "title": "Todo Mundo Quase Morto",
+    "originalTitle": "Shaun of the Dead",
+    "year": 2004,
+    "genres": [
+      "Comédia",
+      "Terror"
+    ],
+    "rating": 7.9,
+    "runtime": 99,
+    "director": "Edgar Wright",
+    "keywords": [
+      "apocalipse",
+      "amizade",
+      "sátira"
+    ],
+    "synopsis": "Shaun tenta reconquistar a namorada no meio de um apocalipse zumbi sem largar o pub.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/dgXPhzNJH8HFTBjXPB177yNx6RI.jpg"
+  },
+  {
+    "id": "truman",
+    "title": "O Show de Truman",
+    "originalTitle": "The Truman Show",
+    "year": 1998,
+    "genres": [
+      "Comédia",
+      "Drama"
+    ],
+    "rating": 8.2,
+    "runtime": 103,
+    "director": "Peter Weir",
+    "keywords": [
+      "identidade",
+      "sátira",
+      "coragem"
+    ],
+    "synopsis": "Truman começa a desconfiar de que a cidade inteira, inclusive o céu, é um cenário montado para ele.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/vuza0WqY239yBXOadKlGwJsZJFE.jpg"
+  },
+  {
+    "id": "lebowski",
+    "title": "O Grande Lebowski",
+    "originalTitle": "The Big Lebowski",
+    "year": 1998,
+    "genres": [
+      "Comédia",
+      "Crime"
+    ],
+    "rating": 8.1,
+    "runtime": 117,
+    "director": "Joel Coen, Ethan Coen",
+    "keywords": [
+      "sátira",
+      "amizade",
+      "investigação"
+    ],
+    "synopsis": "O Cara erra de Lebowski, perde o tapete e entra num sequestro que ele só queria resolver com bowling.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/3bv6WAp6BSxxYvB5ozKFUYuRA8C.jpg"
+  },
+  {
+    "id": "wolf",
+    "title": "O Lobo de Wall Street",
+    "originalTitle": "The Wolf of Wall Street",
+    "year": 2013,
+    "genres": [
+      "Comédia",
+      "Crime"
+    ],
+    "rating": 8.2,
+    "runtime": 180,
+    "director": "Martin Scorsese",
+    "keywords": [
+      "poder",
+      "sátira",
+      "história real"
+    ],
+    "synopsis": "Jordan Belfort transforma uma corretora duvidosa numa festa ilegal até a queda ficar inevitável.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/kW9LmvYHAaS9iA0tHmZVq8hQYoq.jpg"
+  },
+  {
+    "id": "airplane",
+    "title": "Apertem os Cintos... O Piloto Sumiu!",
+    "originalTitle": "Airplane!",
+    "year": 1980,
+    "genres": [
+      "Comédia"
+    ],
+    "rating": 7.7,
+    "runtime": 88,
+    "director": "Jim Abrahams, David Zucker, Jerry Zucker",
+    "keywords": [
+      "sátira",
+      "tensão",
+      "coragem"
+    ],
+    "synopsis": "Um veterano com medo de voar precisa pousar o avião quando a tripulação inteira passa mal.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/7Q3efxd3AF1vQjlSxnlerSA7RzN.jpg"
+  },
+  {
+    "id": "shining",
+    "title": "O Iluminado",
+    "originalTitle": "The Shining",
+    "year": 1980,
+    "genres": [
+      "Terror"
+    ],
+    "rating": 8.4,
+    "runtime": 146,
+    "director": "Stanley Kubrick",
+    "keywords": [
+      "terror psicológico",
+      "sobrenatural",
+      "família"
+    ],
+    "synopsis": "Um escritor aceita cuidar de um hotel vazio no inverno e o isolamento começa a atender de volta.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/uAR0AWqhQL1hQa69UDEbb2rE5Wx.jpg"
+  },
+  {
+    "id": "hereditary",
+    "title": "Hereditário",
+    "originalTitle": "Hereditary",
+    "year": 2018,
+    "genres": [
+      "Terror",
+      "Drama"
+    ],
+    "rating": 7.3,
+    "runtime": 127,
+    "director": "Ari Aster",
+    "keywords": [
+      "terror psicológico",
+      "família",
+      "sobrenatural"
+    ],
+    "synopsis": "Depois de um funeral, uma família descobre que o luto é só a porta de uma herança muito mais antiga.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/4GFPuL14eXi66V96xBWY73Y9PfR.jpg"
+  },
+  {
+    "id": "get-out",
+    "title": "Corra!",
+    "originalTitle": "Get Out",
+    "year": 2017,
+    "genres": [
+      "Terror",
+      "Suspense"
+    ],
+    "rating": 7.8,
+    "runtime": 104,
+    "director": "Jordan Peele",
+    "keywords": [
+      "terror psicológico",
+      "tensão",
+      "injustiça"
+    ],
+    "synopsis": "Um fim de semana na casa dos pais da namorada vai ficando errado de um jeito que Chris não consegue nomear.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/tFXcEccSQMf3lfhfXKSU9iRBpa3.jpg"
+  },
+  {
+    "id": "quiet-place",
+    "title": "Um Lugar Silencioso",
+    "originalTitle": "A Quiet Place",
+    "year": 2018,
+    "genres": [
+      "Terror",
+      "Drama"
+    ],
+    "rating": 7.5,
+    "runtime": 90,
+    "director": "John Krasinski",
+    "keywords": [
+      "sobrevivência",
+      "família",
+      "tensão"
+    ],
+    "synopsis": "Criaturas caçam pelo som, e uma família aprende a viver sem fazer barulho nenhum.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/nAU74GmpUk7t5iklEp3bufwDq4n.jpg"
+  },
+  {
+    "id": "conjuring",
+    "title": "Invocação do Mal",
+    "originalTitle": "The Conjuring",
+    "year": 2013,
+    "genres": [
+      "Terror"
+    ],
+    "rating": 7.5,
+    "runtime": 112,
+    "director": "James Wan",
+    "keywords": [
+      "sobrenatural",
+      "terror psicológico",
+      "família"
+    ],
+    "synopsis": "Os Warren investigam uma fazenda onde algo não deixa os Perron dormirem.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/wVYREutTvI2tmxr6ujrHT704wGF.jpg"
+  },
+  {
+    "id": "it-2017",
+    "title": "It: A Coisa",
+    "originalTitle": "It",
+    "year": 2017,
+    "genres": [
+      "Terror"
+    ],
+    "rating": 7.3,
+    "runtime": 135,
+    "director": "Andy Muschietti",
+    "keywords": [
+      "sobrenatural",
+      "amizade",
+      "coming of age"
+    ],
+    "synopsis": "Crianças de Derry enfrentam um palhaço que se alimenta do que cada uma mais teme.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/9E2y5Q7WlCVNEhP5GiVTjhEhx1o.jpg"
+  },
+  {
+    "id": "exorcist",
+    "title": "O Exorcista",
+    "originalTitle": "The Exorcist",
+    "year": 1973,
+    "genres": [
+      "Terror"
+    ],
+    "rating": 8.1,
+    "runtime": 122,
+    "director": "William Friedkin",
+    "keywords": [
+      "sobrenatural",
+      "terror psicológico",
+      "família"
+    ],
+    "synopsis": "Uma mãe chama dois padres quando a filha começa a falar com uma voz que não é dela.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/5x0CeVHJI8tcDx8tUUwYHQSNILq.jpg"
+  },
+  {
+    "id": "halloween",
+    "title": "Halloween: A Noite do Terror",
+    "originalTitle": "Halloween",
+    "year": 1978,
+    "genres": [
+      "Terror"
+    ],
+    "rating": 7.7,
+    "runtime": 91,
+    "director": "John Carpenter",
+    "keywords": [
+      "terror psicológico",
+      "tensão",
+      "sobrevivência"
+    ],
+    "synopsis": "Michael Myers volta a Haddonfield na noite de Halloween e Laurie só tem uma casa para se trancar.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/wijlZ3HaYMvlDTPqJoTCWKFkCPU.jpg"
+  },
+  {
+    "id": "scream",
+    "title": "Pânico",
+    "originalTitle": "Scream",
+    "year": 1996,
+    "genres": [
+      "Terror",
+      "Suspense"
+    ],
+    "rating": 7.4,
+    "runtime": 111,
+    "director": "Wes Craven",
+    "keywords": [
+      "terror psicológico",
+      "sátira",
+      "tensão"
+    ],
+    "synopsis": "Um assassino de máscara branca liga antes de atacar, e a turma de Woodsboro conhece as regras do gênero.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/lr9ZIrmuwVmZhpZuTCW8D9g0ZJe.jpg"
+  },
+  {
+    "id": "babadook",
+    "title": "O Babadook",
+    "originalTitle": "The Babadook",
+    "year": 2014,
+    "genres": [
+      "Terror"
+    ],
+    "rating": 6.8,
+    "runtime": 94,
+    "director": "Jennifer Kent",
+    "keywords": [
+      "terror psicológico",
+      "família",
+      "sobrenatural"
+    ],
+    "synopsis": "Um livro infantil aparece na estante e o luto de uma mãe ganha dentes.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/qt3fqapeo94TfvMyld8P7gkpXLz.jpg"
+  },
+  {
+    "id": "midsommar",
+    "title": "Midsommar",
+    "originalTitle": "Midsommar",
+    "year": 2019,
+    "genres": [
+      "Terror",
+      "Drama"
+    ],
+    "rating": 7.1,
+    "runtime": 148,
+    "director": "Ari Aster",
+    "keywords": [
+      "terror psicológico",
+      "tensão",
+      "traição"
+    ],
+    "synopsis": "Um casal em crise passa o solstício numa comuna sueca onde o dia não escurece e o ritual não perdoa.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/7LEI8ulZzO5gy9Ww2NVCrKmHeDZ.jpg"
+  },
+  {
+    "id": "witch",
+    "title": "A Bruxa",
+    "originalTitle": "The Witch",
+    "year": 2015,
+    "genres": [
+      "Terror",
+      "Drama"
+    ],
+    "rating": 7,
+    "runtime": 92,
+    "director": "Robert Eggers",
+    "keywords": [
+      "sobrenatural",
+      "família",
+      "terror psicológico"
+    ],
+    "synopsis": "Banida da colônia, uma família puritana vê a floresta e a própria fé começarem a acusar alguém de dentro.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/zap5hpFCWSvdWSuPGAQyjUv2wAC.jpg"
+  },
+  {
+    "id": "sixth-sense",
+    "title": "O Sexto Sentido",
+    "originalTitle": "The Sixth Sense",
+    "year": 1999,
+    "genres": [
+      "Drama",
+      "Suspense"
+    ],
+    "rating": 8.2,
+    "runtime": 107,
+    "director": "M. Night Shyamalan",
+    "keywords": [
+      "sobrenatural",
+      "terror psicológico",
+      "família"
+    ],
+    "synopsis": "Um psicólogo tenta ajudar um menino que diz ver gente morta andando por aí.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/vOyfUXNFSnaTk7Vk5AjpsKTUWsu.jpg"
+  },
+  {
+    "id": "psycho",
+    "title": "Psicose",
+    "originalTitle": "Psycho",
+    "year": 1960,
+    "genres": [
+      "Terror",
+      "Suspense"
+    ],
+    "rating": 8.5,
+    "runtime": 109,
+    "director": "Alfred Hitchcock",
+    "keywords": [
+      "terror psicológico",
+      "assassinato",
+      "tensão"
+    ],
+    "synopsis": "Uma mulher foge com o dinheiro do patrão e para no motel errado, onde o gerente não se separa da mãe.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/yz4QVqPx3h1hD1DfqqQkCq3rmxW.jpg"
+  },
+  {
+    "id": "jaws",
+    "title": "Tubarão",
+    "originalTitle": "Jaws",
+    "year": 1975,
+    "genres": [
+      "Suspense",
+      "Aventura"
+    ],
+    "rating": 8.1,
+    "runtime": 124,
+    "director": "Steven Spielberg",
+    "keywords": [
+      "sobrevivência",
+      "tensão",
+      "coragem"
+    ],
+    "synopsis": "Um tubarão fecha o verão de Amity e o chefe de polícia sai ao mar com um oceanógrafo e um caçador.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/lxM6kqilAdpdhqUl2biYp5frUxE.jpg"
+  },
+  {
+    "id": "train-busan",
+    "title": "Invasão Zumbi",
+    "originalTitle": "Train to Busan",
+    "year": 2016,
+    "genres": [
+      "Ação",
+      "Terror"
+    ],
+    "rating": 7.6,
+    "runtime": 118,
+    "director": "Yeon Sang-ho",
+    "keywords": [
+      "apocalipse",
+      "família",
+      "sobrevivência"
+    ],
+    "synopsis": "Um pai workaholic e a filha embarcam num trem que vai enchendo de infectados estação após estação.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/vNVFt6dtcqnI7hqa6LFBUibuFiw.jpg"
+  },
+  {
+    "id": "toy-story",
+    "title": "Toy Story",
+    "originalTitle": "Toy Story",
+    "year": 1995,
+    "genres": [
+      "Animação",
+      "Comédia"
+    ],
+    "rating": 8.3,
+    "runtime": 81,
+    "director": "John Lasseter",
+    "keywords": [
+      "amizade",
+      "família",
+      "coming of age"
+    ],
+    "synopsis": "O caubói Woody descobre que o novo brinquedo espacial do quarto pode roubar o lugar dele.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/uXDfjJbdP4ijW5hWSBrPrlKpxab.jpg"
+  },
+  {
+    "id": "nemo",
+    "title": "Procurando Nemo",
+    "originalTitle": "Finding Nemo",
+    "year": 2003,
+    "genres": [
+      "Animação",
+      "Aventura"
+    ],
+    "rating": 8.2,
+    "runtime": 100,
+    "director": "Andrew Stanton",
+    "keywords": [
+      "família",
+      "amizade",
+      "coragem"
+    ],
+    "synopsis": "Um peixe-palhaço superprotetor atravessa o oceano para resgatar o filho capturado por um mergulhador.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/eHuGQ10FUzK1mdOY69wF5pGgEf5.jpg"
+  },
+  {
+    "id": "incredibles",
+    "title": "Os Incríveis",
+    "originalTitle": "The Incredibles",
+    "year": 2004,
+    "genres": [
+      "Animação",
+      "Ação"
+    ],
+    "rating": 8,
+    "runtime": 115,
+    "director": "Brad Bird",
+    "keywords": [
+      "família",
+      "super-heróis",
+      "identidade"
+    ],
+    "synopsis": "Uma família de super-heróis aposentados volta à ativa quando um fã rejeitado prepara a vingança.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/2LqaLgk4Z226KkgPJuiOQ58wvrm.jpg"
+  },
+  {
+    "id": "ratatouille",
+    "title": "Ratatouille",
+    "originalTitle": "Ratatouille",
+    "year": 2007,
+    "genres": [
+      "Animação",
+      "Comédia"
+    ],
+    "rating": 8.1,
+    "runtime": 111,
+    "director": "Brad Bird",
+    "keywords": [
+      "amizade",
+      "identidade",
+      "esperança"
+    ],
+    "synopsis": "Um rato com paladar de chef comanda, escondido, a cozinha de um restaurante parisiense.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/t3vaWRPSf6WjDSamIkKDs1iQWna.jpg"
+  },
+  {
+    "id": "up",
+    "title": "Up: Altas Aventuras",
+    "originalTitle": "Up",
+    "year": 2009,
+    "genres": [
+      "Animação",
+      "Aventura"
+    ],
+    "rating": 8.3,
+    "runtime": 96,
+    "director": "Pete Docter",
+    "keywords": [
+      "aventura épica",
+      "amizade",
+      "amor"
+    ],
+    "synopsis": "Um viúvo ata milhares de balões na casa e parte para a cachoeira que prometeu à esposa, com um escoteiro a bordo.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/mFvoEwSfLqbcWwFsDjQebn9bzFe.jpg"
+  },
+  {
+    "id": "wall-e",
+    "title": "WALL·E",
+    "originalTitle": "WALL-E",
+    "year": 2008,
+    "genres": [
+      "Animação",
+      "Ficção Científica"
+    ],
+    "rating": 8.4,
+    "runtime": 98,
+    "director": "Andrew Stanton",
+    "keywords": [
+      "espaço",
+      "amor",
+      "esperança"
+    ],
+    "synopsis": "O último robô da Terra, que compacta lixo há séculos, segue uma sonda e redescobre para que serve companhia.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/hbhFnRzzg6ZDmm8YAmxBnQpQIPh.jpg"
+  },
+  {
+    "id": "inside-out",
+    "title": "Divertida Mente",
+    "originalTitle": "Inside Out",
+    "year": 2015,
+    "genres": [
+      "Animação",
+      "Comédia"
+    ],
+    "rating": 8.1,
+    "runtime": 95,
+    "director": "Pete Docter",
+    "keywords": [
+      "família",
+      "coming of age",
+      "identidade"
+    ],
+    "synopsis": "Alegria e Tristeza se perdem na mente de uma menina que acabou de mudar de cidade.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/2H1TmgdfNtsKlU9jKdeNyYL5y8T.jpg"
+  },
+  {
+    "id": "coco",
+    "title": "Viva: A Vida é uma Festa",
+    "originalTitle": "Coco",
+    "year": 2017,
+    "genres": [
+      "Animação",
+      "Fantasia"
+    ],
+    "rating": 8.4,
+    "runtime": 105,
+    "director": "Lee Unkrich, Adrian Molina",
+    "keywords": [
+      "família",
+      "música",
+      "mundo fantástico"
+    ],
+    "synopsis": "No Dia dos Mortos, Miguel entra na terra dos ancestrais para provar que nasceu para a música.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/6Ryitt95xrO8KXuqRGm1fUuNwqF.jpg"
+  },
+  {
+    "id": "soul",
+    "title": "Soul: Uma Aventura com Alma",
+    "originalTitle": "Soul",
+    "year": 2020,
+    "genres": [
+      "Animação",
+      "Comédia"
+    ],
+    "rating": 8,
+    "runtime": 100,
+    "director": "Pete Docter, Kemp Powers",
+    "keywords": [
+      "música",
+      "identidade",
+      "esperança"
+    ],
+    "synopsis": "Um pianista de jazz que finalmente conseguiu a grande chance acorda no lugar onde as almas esperam nascer.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/hm58Jw4Lw8OIeECIq5qyPYhAeRJ.jpg"
+  },
+  {
+    "id": "spider-verse",
+    "title": "Homem-Aranha no Aranhaverso",
+    "originalTitle": "Spider-Man: Into the Spider-Verse",
+    "year": 2018,
+    "genres": [
+      "Animação",
+      "Ação"
+    ],
+    "rating": 8.4,
+    "runtime": 117,
+    "director": "Bob Persichetti, Peter Ramsey, Rodney Rothman",
+    "keywords": [
+      "super-heróis",
+      "identidade",
+      "coming of age"
+    ],
+    "synopsis": "Miles Morales ganha poderes no dia em que descobre que não é o único Homem-Aranha do multiverso.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/iiZZdoQBEYBv6id8su7ImL0oCbD.jpg"
+  },
+  {
+    "id": "across-verse",
+    "title": "Homem-Aranha: Através do Aranhaverso",
+    "originalTitle": "Spider-Man: Across the Spider-Verse",
+    "year": 2023,
+    "genres": [
+      "Animação",
+      "Ação"
+    ],
+    "rating": 8.6,
+    "runtime": 140,
+    "director": "Joaquim Dos Santos, Kemp Powers, Justin K. Thompson",
+    "keywords": [
+      "super-heróis",
+      "identidade",
+      "família"
+    ],
+    "synopsis": "Miles atravessa universos atrás de Gwen e esbarra numa sociedade que não aceita o futuro que ele escolheu.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/8Vt6mWEReuy4Of61Lnj5Xj704m8.jpg"
+  },
+  {
+    "id": "shrek",
+    "title": "Shrek",
+    "originalTitle": "Shrek",
+    "year": 2001,
+    "genres": [
+      "Animação",
+      "Comédia"
+    ],
+    "rating": 7.9,
+    "runtime": 90,
+    "director": "Andrew Adamson, Vicky Jenson",
+    "keywords": [
+      "sátira",
+      "amizade",
+      "mundo fantástico"
+    ],
+    "synopsis": "Um ogro que só queria o pântano de volta aceita resgatar uma princesa com um burro falante de escudeiro.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/zscUsmzDJFZjUY8f8BQqMSWlmNQ.jpg"
+  },
+  {
+    "id": "httyd",
+    "title": "Como Treinar o Seu Dragão",
+    "originalTitle": "How to Train Your Dragon",
+    "year": 2010,
+    "genres": [
+      "Animação",
+      "Aventura"
+    ],
+    "rating": 8.1,
+    "runtime": 98,
+    "director": "Chris Sanders, Dean DeBlois",
+    "keywords": [
+      "amizade",
+      "aventura épica",
+      "coragem"
+    ],
+    "synopsis": "O pior viking da aldeia derruba um dragão e descobre que a guerra da família dele está errada.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/5MfK01Jpx6at2Q0bIxtwE6Cigmh.jpg"
+  },
+  {
+    "id": "spirited",
+    "title": "A Viagem de Chihiro",
+    "originalTitle": "Spirited Away",
+    "year": 2001,
+    "genres": [
+      "Animação",
+      "Fantasia"
+    ],
+    "rating": 8.6,
+    "runtime": 125,
+    "director": "Hayao Miyazaki",
+    "keywords": [
+      "mundo fantástico",
+      "coragem",
+      "identidade"
+    ],
+    "synopsis": "Chihiro entra num balneário de espíritos e precisa trabalhar para lembrar o próprio nome e salvar os pais.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/jUo8cNmU400WtZiJss45HNXlQ2e.jpg"
+  },
+  {
+    "id": "howl",
+    "title": "O Castelo Animado",
+    "originalTitle": "Howl's Moving Castle",
+    "year": 2004,
+    "genres": [
+      "Animação",
+      "Fantasia"
+    ],
+    "rating": 8.2,
+    "runtime": 119,
+    "director": "Hayao Miyazaki",
+    "keywords": [
+      "magia",
+      "amor",
+      "guerra"
+    ],
+    "synopsis": "Amaldiçoada com o corpo de uma velha, Sophie sobe num castelo ambulante atrás de um feiticeiro vaidoso.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/13kOl2v0nD2OLbVSHnHk8GUFEhO.jpg"
+  },
+  {
+    "id": "lion-king",
+    "title": "O Rei Leão",
+    "originalTitle": "The Lion King",
+    "year": 1994,
+    "genres": [
+      "Animação",
+      "Drama"
+    ],
+    "rating": 8.5,
+    "runtime": 88,
+    "director": "Roger Allers, Rob Minkoff",
+    "keywords": [
+      "família",
+      "redenção",
+      "aventura épica"
+    ],
+    "synopsis": "O filhote Simba foge depois da morte do pai e precisa voltar para o reino que o tio tomou.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/sKCr78MXSLixwmZ8DyJLrpMsd15.jpg"
+  },
+  {
+    "id": "klaus",
+    "title": "Klaus",
+    "originalTitle": "Klaus",
+    "year": 2019,
+    "genres": [
+      "Animação",
+      "Comédia"
+    ],
+    "rating": 8.2,
+    "runtime": 96,
+    "director": "Sergio Pablos",
+    "keywords": [
+      "família",
+      "amizade",
+      "esperança"
+    ],
+    "synopsis": "Um carteiro mandado para uma ilha em guerra entre famílias acaba ajudando a inventar o Natal.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/q125RHUDgR4gjwh1QkfYuJLYkL.jpg"
+  },
+  {
+    "id": "your-name",
+    "title": "Your Name",
+    "originalTitle": "Your Name.",
+    "year": 2016,
+    "genres": [
+      "Animação",
+      "Romance"
+    ],
+    "rating": 8.4,
+    "runtime": 106,
+    "director": "Makoto Shinkai",
+    "keywords": [
+      "amor",
+      "viagem no tempo",
+      "identidade"
+    ],
+    "synopsis": "Dois adolescentes começam a acordar no corpo um do outro e correm contra um cometa para se encontrar de verdade.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/vfJFJPepRKapMd5G2ro7klIRysq.jpg"
+  },
+  {
+    "id": "titanic",
+    "title": "Titanic",
+    "originalTitle": "Titanic",
+    "year": 1997,
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "rating": 7.9,
+    "runtime": 194,
+    "director": "James Cameron",
+    "keywords": [
+      "amor",
+      "história real",
+      "coragem"
+    ],
+    "synopsis": "Rose e Jack se conhecem a bordo do navio que o mundo inteiro jurava ser inafundável.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/9xjZS2rlVxm8SFx8kPC3aIGCOYQ.jpg"
+  },
+  {
+    "id": "notebook",
+    "title": "Diário de uma Paixão",
+    "originalTitle": "The Notebook",
+    "year": 2004,
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "rating": 7.8,
+    "runtime": 123,
+    "director": "Nick Cassavetes",
+    "keywords": [
+      "amor",
+      "nostalgia",
+      "família"
+    ],
+    "synopsis": "Um verão dos anos 40 vira o diário que um homem lê para uma mulher que já não reconhece a própria história.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/rNzQyW4f8B8cQeg7Dgj3n6eT5k9.jpg"
+  },
+  {
+    "id": "lalaland",
+    "title": "La La Land: Cantando Estações",
+    "originalTitle": "La La Land",
+    "year": 2016,
+    "genres": [
+      "Romance",
+      "Drama"
+    ],
+    "rating": 8,
+    "runtime": 128,
+    "director": "Damien Chazelle",
+    "keywords": [
+      "amor",
+      "música",
+      "sonhos"
+    ],
+    "synopsis": "Uma atriz e um pianista de jazz se encontram em Los Angeles no exato ponto em que o sonho e o amor disputam a agenda.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/uDO8zWDhfWwoFdKS4fzkUJt0Rf0.jpg"
+  },
+  {
+    "id": "before-sunrise",
+    "title": "Antes do Amanhecer",
+    "originalTitle": "Before Sunrise",
+    "year": 1995,
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "rating": 8.1,
+    "runtime": 101,
+    "director": "Richard Linklater",
+    "keywords": [
+      "amor",
+      "esperança",
+      "identidade"
+    ],
+    "synopsis": "Dois estranhos descem do trem em Viena e passam uma única noite andando, falando e adiando a despedida.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/kf1Jb1c2JAOqjuzA3H4oDM263uB.jpg"
+  },
+  {
+    "id": "before-sunset",
+    "title": "Antes do Pôr do Sol",
+    "originalTitle": "Before Sunset",
+    "year": 2004,
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "rating": 8.1,
+    "runtime": 80,
+    "director": "Richard Linklater",
+    "keywords": [
+      "amor",
+      "nostalgia",
+      "identidade"
+    ],
+    "synopsis": "Nove anos depois, Jesse e Celine se reencontram em Paris e têm só a tarde para saber o que ficou pendente.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/gycdE1ARByGQcK4fYR2mgpU6OO.jpg"
+  },
+  {
+    "id": "pride",
+    "title": "Orgulho e Preconceito",
+    "originalTitle": "Pride & Prejudice",
+    "year": 2005,
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "rating": 7.8,
+    "runtime": 129,
+    "director": "Joe Wright",
+    "keywords": [
+      "amor",
+      "família",
+      "identidade"
+    ],
+    "synopsis": "Elizabeth Bennet decide que o senhor Darcy é insuportável, e o campo inglês inteiro conspira para provar o contrário.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/o8UhmEbWPHmTUxP0lMuCoqNkbB3.jpg"
+  },
+  {
+    "id": "notting-hill",
+    "title": "Um Lugar Chamado Notting Hill",
+    "originalTitle": "Notting Hill",
+    "year": 1999,
+    "genres": [
+      "Comédia",
+      "Romance"
+    ],
+    "rating": 7.2,
+    "runtime": 124,
+    "director": "Roger Michell",
+    "keywords": [
+      "amor",
+      "sátira",
+      "amizade"
+    ],
+    "synopsis": "O dono de uma livraria de viagem esbarra numa estrela de cinema e tenta manter os dois mundos de pé.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/hHRIf2XHeQMbyRb3HUx19SF5Ujw.jpg"
+  },
+  {
+    "id": "love-actually",
+    "title": "Simplesmente Amor",
+    "originalTitle": "Love Actually",
+    "year": 2003,
+    "genres": [
+      "Comédia",
+      "Romance"
+    ],
+    "rating": 7.6,
+    "runtime": 135,
+    "director": "Richard Curtis",
+    "keywords": [
+      "amor",
+      "família",
+      "amizade"
+    ],
+    "synopsis": "Nas semanas antes do Natal, várias histórias de amor em Londres tropeçam umas nas outras.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/7QPeVsr9rcFU9Gl90yg0gTOTpVv.jpg"
+  },
+  {
+    "id": "about-time",
+    "title": "Questão de Tempo",
+    "originalTitle": "About Time",
+    "year": 2013,
+    "genres": [
+      "Comédia",
+      "Romance"
+    ],
+    "rating": 7.8,
+    "runtime": 123,
+    "director": "Richard Curtis",
+    "keywords": [
+      "viagem no tempo",
+      "amor",
+      "família"
+    ],
+    "synopsis": "Tim descobre que os homens da família podem voltar no próprio tempo e tenta usar o dom para acertar a vida.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/ls6zswrOZVhCXQBh96DlbnLBajM.jpg"
+  },
+  {
+    "id": "eternal",
+    "title": "Brilho Eterno de uma Mente sem Lembranças",
+    "originalTitle": "Eternal Sunshine of the Spotless Mind",
+    "year": 2004,
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "rating": 8.3,
+    "runtime": 108,
+    "director": "Michel Gondry",
+    "keywords": [
+      "amor",
+      "identidade",
+      "sonhos"
+    ],
+    "synopsis": "Joel paga para apagar Clementine da memória e, no meio do procedimento, tenta escondê-la dentro da própria cabeça.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/5MwkWH9tYHv3mV9OdYTMR5qreIz.jpg"
+  },
+  {
+    "id": "five-hundred",
+    "title": "(500) Dias com Ela",
+    "originalTitle": "(500) Days of Summer",
+    "year": 2009,
+    "genres": [
+      "Comédia",
+      "Romance"
+    ],
+    "rating": 7.7,
+    "runtime": 95,
+    "director": "Marc Webb",
+    "keywords": [
+      "amor",
+      "nostalgia",
+      "identidade"
+    ],
+    "synopsis": "Tom reconta, fora de ordem, os 500 dias em que Summer foi e deixou de ser o amor da vida dele.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/qXAuQ9hF30sQRsXf40OfRVl0MJZ.jpg"
+  },
+  {
+    "id": "silver-linings",
+    "title": "O Lado Bom da Vida",
+    "originalTitle": "Silver Linings Playbook",
+    "year": 2012,
+    "genres": [
+      "Comédia",
+      "Drama"
+    ],
+    "rating": 7.7,
+    "runtime": 122,
+    "director": "David O. Russell",
+    "keywords": [
+      "amor",
+      "família",
+      "redenção"
+    ],
+    "synopsis": "Depois de um colapso, Pat volta para a casa dos pais e encontra em Tiffany alguém tão sem filtro quanto ele.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/fhHB1uvfFKKFbj6bTKE8xdtsjKi.jpg"
+  },
+  {
+    "id": "when-harry",
+    "title": "Harry e Sally: Feitos Um para o Outro",
+    "originalTitle": "When Harry Met Sally...",
+    "year": 1989,
+    "genres": [
+      "Comédia",
+      "Romance"
+    ],
+    "rating": 7.7,
+    "runtime": 96,
+    "director": "Rob Reiner",
+    "keywords": [
+      "amor",
+      "amizade",
+      "sátira"
+    ],
+    "synopsis": "Harry e Sally passam anos discutindo se um homem e uma mulher podem ser só amigos.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/rFOiFUhTMtDetqCGClC9PIgnC1P.jpg"
+  },
+  {
+    "id": "amelie",
+    "title": "O Fabuloso Destino de Amélie Poulain",
+    "originalTitle": "Amélie",
+    "year": 2001,
+    "genres": [
+      "Comédia",
+      "Romance"
+    ],
+    "rating": 8.3,
+    "runtime": 122,
+    "director": "Jean-Pierre Jeunet",
+    "keywords": [
+      "amor",
+      "esperança",
+      "nostalgia"
+    ],
+    "synopsis": "Uma garçonete tímida de Montmartre decide consertar a vida dos vizinhos e esquece de consertar a própria.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/nSxDa3M9aMvGVLoItzWTepQ5h5d.jpg"
+  },
+  {
+    "id": "fellowship",
+    "title": "O Senhor dos Anéis: A Sociedade do Anel",
+    "originalTitle": "The Lord of the Rings: The Fellowship of the Ring",
+    "year": 2001,
+    "genres": [
+      "Aventura",
+      "Fantasia"
+    ],
+    "rating": 8.9,
+    "runtime": 178,
+    "director": "Peter Jackson",
+    "keywords": [
+      "aventura épica",
+      "magia",
+      "amizade"
+    ],
+    "synopsis": "Frodo herda um anel que precisa ser destruído e parte com oito companheiros rumo à montanha inimiga.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/6oom5QYQ2yQTMJIbnvbkBL9cHo6.jpg"
+  },
+  {
+    "id": "towers",
+    "title": "O Senhor dos Anéis: As Duas Torres",
+    "originalTitle": "The Lord of the Rings: The Two Towers",
+    "year": 2002,
+    "genres": [
+      "Aventura",
+      "Fantasia"
+    ],
+    "rating": 8.8,
+    "runtime": 179,
+    "director": "Peter Jackson",
+    "keywords": [
+      "aventura épica",
+      "guerra",
+      "coragem"
+    ],
+    "synopsis": "A sociedade se parte: enquanto Frodo segue com Gollum, Rohan se prepara para o cerco de Helm.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/5VTN0pR8gcqV3EPUHHfMGnJYN9L.jpg"
+  },
+  {
+    "id": "return-king",
+    "title": "O Senhor dos Anéis: O Retorno do Rei",
+    "originalTitle": "The Lord of the Rings: The Return of the King",
+    "year": 2003,
+    "genres": [
+      "Aventura",
+      "Fantasia"
+    ],
+    "rating": 9,
+    "runtime": 201,
+    "director": "Peter Jackson",
+    "keywords": [
+      "aventura épica",
+      "guerra",
+      "coragem"
+    ],
+    "synopsis": "Gondor enfrenta o portão negro enquanto dois hobbits sobem a última encosta da Montanha da Perdição.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/rCzpDGLbOoPwLjy3OAm5NUPOTrC.jpg"
+  },
+  {
+    "id": "hp-stone",
+    "title": "Harry Potter e a Pedra Filosofal",
+    "originalTitle": "Harry Potter and the Philosopher's Stone",
+    "year": 2001,
+    "genres": [
+      "Aventura",
+      "Fantasia"
+    ],
+    "rating": 7.6,
+    "runtime": 152,
+    "director": "Chris Columbus",
+    "keywords": [
+      "magia",
+      "amizade",
+      "escola"
+    ],
+    "synopsis": "Um menino que dormia debaixo da escada descobre que é bruxo e entra no Expresso de Hogwarts.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/wuMc08IPKEatf9rnMNXvIDxqP4W.jpg"
+  },
+  {
+    "id": "hp-azkaban",
+    "title": "Harry Potter e o Prisioneiro de Azkaban",
+    "originalTitle": "Harry Potter and the Prisoner of Azkaban",
+    "year": 2004,
+    "genres": [
+      "Aventura",
+      "Fantasia"
+    ],
+    "rating": 7.9,
+    "runtime": 142,
+    "director": "Alfonso Cuarón",
+    "keywords": [
+      "magia",
+      "viagem no tempo",
+      "tensão"
+    ],
+    "synopsis": "Um prisioneiro foge de Azkaban e Harry passa a ver dementadores em cada corredor da escola.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/aWxwnYoe8p2d2fcxOqtvAtJ72Rw.jpg"
+  },
+  {
+    "id": "pans-labyrinth",
+    "title": "O Labirinto do Fauno",
+    "originalTitle": "Pan's Labyrinth",
+    "year": 2006,
+    "genres": [
+      "Drama",
+      "Fantasia"
+    ],
+    "rating": 8.2,
+    "runtime": 118,
+    "director": "Guillermo del Toro",
+    "keywords": [
+      "mundo fantástico",
+      "guerra",
+      "coragem"
+    ],
+    "synopsis": "Na Espanha franquista, uma menina encontra um fauno que promete um reino subterrâneo se ela cumprir três tarefas.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/khBQ6nN5FLfg9XgPXIZDkABJjqo.jpg"
+  },
+  {
+    "id": "jurassic",
+    "title": "Jurassic Park: O Parque dos Dinossauros",
+    "originalTitle": "Jurassic Park",
+    "year": 1993,
+    "genres": [
+      "Aventura",
+      "Ficção Científica"
+    ],
+    "rating": 8.2,
+    "runtime": 127,
+    "director": "Steven Spielberg",
+    "keywords": [
+      "aventura épica",
+      "sobrevivência",
+      "tensão"
+    ],
+    "synopsis": "Um parque de dinossauros clonados abre as portas antes da hora, e a energia cai na primeira tempestade.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/oU7Oq2kFAAlGqbU4VoAE36g4hoI.jpg"
+  }
+]
