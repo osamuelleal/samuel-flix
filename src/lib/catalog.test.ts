@@ -13,6 +13,8 @@ describe('catálogo', () => {
       expect(movie.title.length).toBeGreaterThan(0)
       expect(movie.originalTitle.length).toBeGreaterThan(0)
       expect(movie.synopsis.length).toBeGreaterThan(40)
+      expect(movie.synopsisEn.length).toBeGreaterThan(40)
+      expect(movie.synopsisEn).not.toBe(movie.synopsis)
       expect(movie.director.length).toBeGreaterThan(0)
       expect(movie.year).toBeGreaterThan(1920)
       expect(movie.year).toBeLessThanOrEqual(2026)

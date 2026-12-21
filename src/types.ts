@@ -9,8 +9,18 @@ export interface Movie {
   director: string
   keywords: string[]
   synopsis: string
+  synopsisEn: string
   posterUrl: string
 }
+
+export type Reason =
+  | { kind: 'genres'; values: string[] }
+  | { kind: 'keywords'; values: string[] }
+  | { kind: 'closest'; id: string }
+  | { kind: 'sameEra' }
+  | { kind: 'nearEra'; years: number }
+  | { kind: 'similarRating' }
+  | { kind: 'learned' }
 
 export interface TrainingLog {
   epoch: number
@@ -30,7 +40,7 @@ export interface Explanation {
   influences: Influence[]
   matchedGenres: string[]
   matchedKeywords: string[]
-  reasons: string[]
+  reasons: Reason[]
 }
 
 export interface ScoredMovie {

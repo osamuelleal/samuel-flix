@@ -20,6 +20,7 @@ function movie(
     runtime: 120,
     director: 'Direção',
     synopsis: 'Sinopse usada apenas no teste do motor.',
+    synopsisEn: 'Synopsis used only by the engine test.',
     posterUrl: '',
     keywords,
   }

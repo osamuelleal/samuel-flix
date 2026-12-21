@@ -6,6 +6,8 @@ import { Results } from './components/Results'
 import { SelectionBar } from './components/SelectionBar'
 import { TrainingOverlay } from './components/TrainingOverlay'
 import { movies } from './data/movies'
+import { useI18n } from './i18n/LanguageContext'
+import { searchBlob } from './i18n/text'
 import { normalizeSearch } from './lib/format'
 import { GENRES, DEFAULT_EPOCHS } from './lib/taxonomy'
 import { cancelRecommendation, runInWorker, type WorkerProgress } from './lib/workerClient'
@@ -16,15 +18,13 @@ const MAX_PICKS = 5
 
 type Phase = 'browse' | 'training' | 'results'
 
-function matchesQuery(movie: { title: string; originalTitle: string; director: string; keywords: string[] }, query: string) {
+function matchesQuery(movie: (typeof movies)[number], query: string) {
   if (!query) return true
-  const haystack = normalizeSearch(
-    [movie.title, movie.originalTitle, movie.director, ...movie.keywords].join(' '),
-  )
-  return haystack.includes(query)
+  return normalizeSearch(searchBlob(movie)).includes(query)
 }
 
 export default function App() {
+  const { t } = useI18n()
   const [phase, setPhase] = useState<Phase>('browse')
   const [selectedIds, setSelectedIds] = useState<string[]>([])
   const [query, setQuery] = useState('')
@@ -88,17 +88,17 @@ export default function App() {
       window.scrollTo({ top: 0, behavior: 'smooth' })
     } catch (error) {
       if (error instanceof Error && error.message === 'cancelled') return
-      setNotice('Não foi possível treinar o modelo neste navegador. Tente de novo.')
+      setNotice(t.trainError)
       setPhase('browse')
     }
-  }, [])
+  }, [t.trainError])
 
   const toggle = (id: string) => {
     setNotice(null)
     setSelectedIds((current) => {
       if (current.includes(id)) return current.filter((item) => item !== id)
       if (current.length >= MAX_PICKS) {
-        setNotice('Você pode escolher no máximo 5 filmes.')
+        setNotice(t.maxPicks)
         return current
       }
       return [...current, id]
@@ -133,7 +133,7 @@ export default function App() {
     return () => window.clearTimeout(timer)
   }, [notice])
 
-  const resetLabel = phase === 'browse' ? 'Limpar' : 'Editar escolhas'
+  const resetLabel = phase === 'browse' ? t.clear : t.editPicks
   const showReset = phase !== 'browse' || selectedIds.length > 0
 
   return (
@@ -214,7 +214,7 @@ export default function App() {
         </div>
       ) : null}
       <footer className="px-4 py-8 text-center text-xs text-white/40 md:px-10">
-        Samuel Flix · portfólio de Engenharia de IA Aplicada (UniPDS) · TensorFlow.js 100% no navegador
+        {t.footer}
       </footer>
     </div>
   )

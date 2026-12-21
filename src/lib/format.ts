@@ -1,5 +1,5 @@
-export function formatRating(rating: number): string {
-  return rating.toLocaleString('pt-BR', {
+export function formatRating(rating: number, locale: string = 'pt-BR'): string {
+  return rating.toLocaleString(locale, {
     minimumFractionDigits: 1,
     maximumFractionDigits: 1,
   })

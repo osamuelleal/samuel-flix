@@ -1,4 +1,7 @@
 import type { Movie, RecommendationResult, ScoredMovie } from '../types'
+import { useI18n } from '../i18n/LanguageContext'
+import { genreLabel } from '../i18n/labels'
+import { movieTitle, vibeLabel } from '../i18n/text'
 import { Carousel } from './Carousel'
 import { GenreChips } from './GenreChips'
 import { Hero } from './Hero'
@@ -29,11 +32,10 @@ export function Results({
   onGenreChange,
   onOpen,
 }: ResultsProps) {
+  const { locale, t } = useI18n()
   const hero = filtering ? visible[0] : result.recommendations[0]
   if (!hero) {
-    return (
-      <p className="px-4 pt-28 text-white/70 md:px-10">Nenhum filme encontrado para esse filtro.</p>
-    )
+    return <p className="px-4 pt-28 text-white/70 md:px-10">{t.emptyFilter}</p>
   }
 
   const rest = (filtering ? visible.slice(1) : result.recommendations.slice(1)).filter(
@@ -59,28 +61,28 @@ export function Results({
     <div>
       <Hero
         pick={hero}
-        eyebrow={filtering ? 'Melhor resultado do filtro' : 'Recomendação nº 1'}
+        eyebrow={filtering ? t.bestFilter : t.topPick}
         onOpen={() => onOpen(hero)}
       />
       <div className="mx-4 mb-6 md:mx-10">
         <GenreChips genres={genres} counts={counts} active={activeGenre} onChange={onGenreChange} />
       </div>
       <div className="mx-4 mb-8 md:mx-10">
-        <h2 className="mb-3 text-lg font-bold">Porque você escolheu</h2>
+        <h2 className="mb-3 text-lg font-bold">{t.becauseYouPicked}</h2>
         <div className="flex gap-3 overflow-x-auto">
           {selected.map((movie) => (
             <div key={movie.id} className="w-16 shrink-0">
               <Poster movie={movie} className="aspect-[2/3] w-full rounded" />
-              <p className="mt-1 line-clamp-2 text-[11px] text-white/70">{movie.title}</p>
+              <p className="mt-1 line-clamp-2 text-[11px] text-white/70">{movieTitle(movie, locale)}</p>
             </div>
           ))}
         </div>
       </div>
       {filtering ? (
         <section className="px-4 pb-10 md:px-10">
-          <h2 className="mb-4 text-xl font-bold">Filtrando recomendações</h2>
+          <h2 className="mb-4 text-xl font-bold">{t.filtering}</h2>
           {visible.length === 0 ? (
-            <p className="text-white/60">Nenhum filme encontrado para esse filtro.</p>
+            <p className="text-white/60">{t.emptyFilter}</p>
           ) : (
             <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 xl:grid-cols-6">
               {visible
@@ -99,7 +101,7 @@ export function Results({
       ) : (
         <>
           <Carousel
-            title="Top Recomendações para Você"
+            title={t.topRow}
             items={rest.slice(0, 15).map((item) => ({
               movie: item.movie,
               matchPercent: item.explanation.matchPercent,
@@ -112,7 +114,7 @@ export function Results({
           {genreRows.map((row) => (
             <Carousel
               key={row.genre}
-              title={`Porque você curte ${row.genre}`}
+              title={t.becauseGenre(genreLabel(row.genre, locale))}
               items={row.items.map((item) => ({
                 movie: item.movie,
                 matchPercent: item.explanation.matchPercent,
@@ -125,7 +127,7 @@ export function Results({
           ))}
           {vibe && vibeItems.length >= 4 ? (
             <Carousel
-              title={`Clima de ${vibe}`}
+              title={t.vibeRow(vibeLabel(vibe, locale))}
               items={vibeItems.map((item) => ({
                 movie: item.movie,
                 matchPercent: item.explanation.matchPercent,

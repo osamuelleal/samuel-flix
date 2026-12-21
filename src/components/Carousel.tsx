@@ -1,5 +1,6 @@
 import { useRef } from 'react'
 import type { Movie } from '../types'
+import { useI18n } from '../i18n/LanguageContext'
 import { MovieCard } from './MovieCard'
 
 interface CarouselItem {
@@ -14,6 +15,7 @@ interface CarouselProps {
 }
 
 export function Carousel({ title, items, onOpen }: CarouselProps) {
+  const { t } = useI18n()
   const scroller = useRef<HTMLDivElement>(null)
 
   const scrollBy = (direction: number) => {
@@ -32,7 +34,7 @@ export function Carousel({ title, items, onOpen }: CarouselProps) {
       <div className="relative">
         <button
           type="button"
-          aria-label={`Rolar ${title} para a esquerda`}
+          aria-label={t.scrollLeft(title)}
           onClick={() => scrollBy(-1)}
           className="absolute left-1 top-1/3 z-20 hidden h-12 w-10 -translate-y-1/2 items-center justify-center rounded bg-black/70 text-2xl text-white opacity-0 transition hover:bg-black group-hover/row:opacity-100 md:flex"
         >
@@ -51,7 +53,7 @@ export function Carousel({ title, items, onOpen }: CarouselProps) {
         </div>
         <button
           type="button"
-          aria-label={`Rolar ${title} para a direita`}
+          aria-label={t.scrollRight(title)}
           onClick={() => scrollBy(1)}
           className="absolute right-1 top-1/3 z-20 hidden h-12 w-10 -translate-y-1/2 items-center justify-center rounded bg-black/70 text-2xl text-white opacity-0 transition hover:bg-black group-hover/row:opacity-100 md:flex"
         >

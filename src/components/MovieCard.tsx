@@ -1,4 +1,7 @@
 import type { Movie } from '../types'
+import { useI18n } from '../i18n/LanguageContext'
+import { genreLabels } from '../i18n/labels'
+import { movieTitle } from '../i18n/text'
 import { formatRating } from '../lib/format'
 import { Poster } from './Poster'
 
@@ -17,6 +20,8 @@ export function MovieCard({
   matchPercent,
   onClick,
 }: MovieCardProps) {
+  const { locale } = useI18n()
+  const title = movieTitle(movie, locale)
   return (
     <button
       type="button"
@@ -35,9 +40,9 @@ export function MovieCard({
         <Poster movie={movie} className="aspect-[2/3] w-full" />
         <div className="pointer-events-none absolute inset-0 rounded-md bg-gradient-to-t from-black via-black/20 to-transparent opacity-0 transition duration-300 group-hover:opacity-100 group-focus-visible:opacity-100" />
         <div className="absolute inset-x-0 bottom-0 translate-y-2 p-3 opacity-0 transition duration-300 group-hover:translate-y-0 group-hover:opacity-100 group-focus-visible:translate-y-0 group-focus-visible:opacity-100">
-          <p className="line-clamp-2 text-sm font-bold leading-tight">{movie.title}</p>
+          <p className="line-clamp-2 text-sm font-bold leading-tight">{title}</p>
           <p className="mt-1 text-[11px] text-white/75">
-            {movie.year} · {movie.genres.slice(0, 2).join(' · ')}
+            {movie.year} · {genreLabels(movie.genres.slice(0, 2), locale).join(' · ')}
           </p>
         </div>
         {selected ? (
@@ -51,11 +56,11 @@ export function MovieCard({
           </span>
         ) : (
           <span className="absolute right-2 top-2 rounded bg-black/70 px-1.5 py-0.5 text-[11px] font-semibold text-amber-300">
-            {formatRating(movie.rating)}
+            {formatRating(movie.rating, locale)}
           </span>
         )}
       </div>
-      <p className="mt-2 line-clamp-1 px-0.5 text-sm font-medium text-white/90 md:hidden">{movie.title}</p>
+      <p className="mt-2 line-clamp-1 px-0.5 text-sm font-medium text-white/90 md:hidden">{title}</p>
     </button>
   )
 }

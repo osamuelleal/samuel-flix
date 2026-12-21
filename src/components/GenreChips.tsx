@@ -1,3 +1,6 @@
+import { useI18n } from '../i18n/LanguageContext'
+import { genreLabel } from '../i18n/labels'
+
 interface GenreChipsProps {
   genres: string[]
   counts: Map<string, number>
@@ -6,12 +9,14 @@ interface GenreChipsProps {
 }
 
 export function GenreChips({ genres, counts, active, onChange }: GenreChipsProps) {
+  const { locale, t } = useI18n()
   const options = ['Todos', ...genres]
   return (
     <div className="row-scroll flex gap-2 overflow-x-auto pb-1">
       {options.map((genre) => {
         const selected = genre === active
         const count = genre === 'Todos' ? null : counts.get(genre)
+        const label = genre === 'Todos' ? t.allGenres : genreLabel(genre, locale)
         return (
           <button
             key={genre}
@@ -24,7 +29,7 @@ export function GenreChips({ genres, counts, active, onChange }: GenreChipsProps
                 : 'bg-white/10 text-white/80 hover:bg-white/20'
             }`}
           >
-            {genre}
+            {label}
             {count != null ? <span className="ml-1 text-xs opacity-70">{count}</span> : null}
           </button>
         )

@@ -1,4 +1,4 @@
-import type { Explanation, Movie } from '../types'
+import type { Explanation, Movie, Reason } from '../types'
 import { cosineSimilarity } from './features'
 import { GENRES } from './taxonomy'
 
@@ -59,26 +59,26 @@ export function explainRecommendation(
     ...selected.map((pick) => Math.abs(pick.rating - movie.rating)),
   )
 
-  const reasons: string[] = []
+  const reasons: Reason[] = []
   if (matchedGenres.length > 0) {
-    reasons.push(`Gêneros em comum: ${matchedGenres.join(', ')}`)
+    reasons.push({ kind: 'genres', values: matchedGenres })
   }
   if (matchedKeywords.length > 0) {
-    reasons.push(`Clima parecido: ${matchedKeywords.slice(0, 3).join(', ')}`)
+    reasons.push({ kind: 'keywords', values: matchedKeywords.slice(0, 3) })
   }
   if (primary) {
-    reasons.push(`Mais próximo de ${primary.title}`)
+    reasons.push({ kind: 'closest', id: primary.id })
   }
   if (yearGap <= 8) {
-    reasons.push(yearGap === 0 ? 'Mesma época de lançamento' : `Época próxima (${yearGap} anos)`)
+    reasons.push(yearGap === 0 ? { kind: 'sameEra' } : { kind: 'nearEra', years: yearGap })
   }
   if (ratingGap <= 0.6) {
-    reasons.push('Nota parecida com a dos seus favoritos')
+    reasons.push({ kind: 'similarRating' })
   }
 
   const knownGenres = matchedGenres.filter((genre) => GENRES.includes(genre as (typeof GENRES)[number]))
   if (reasons.length === 0) {
-    reasons.push('Compatível com o vetor de gosto aprendido pela rede')
+    reasons.push({ kind: 'learned' })
   }
 
   const preferenceSimilarity = cosineSimilarity(movieVector, preference)

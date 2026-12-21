@@ -12,6 +12,7 @@ function movie(overrides: Partial<Movie> & Pick<Movie, 'id' | 'genres' | 'keywor
     runtime: 120,
     director: 'Direção',
     synopsis: 'Sinopse de teste.',
+    synopsisEn: 'Test synopsis.',
     posterUrl: '',
     ...overrides,
   }

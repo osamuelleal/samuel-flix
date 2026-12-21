@@ -1,3 +1,6 @@
+import { useI18n } from '../i18n/LanguageContext'
+import type { Locale } from '../i18n/locale'
+
 interface NavbarProps {
   query: string
   onQueryChange: (value: string) => void
@@ -6,7 +9,14 @@ interface NavbarProps {
   showReset: boolean
 }
 
+const LOCALES: { id: Locale; label: string }[] = [
+  { id: 'pt-BR', label: 'PT' },
+  { id: 'en', label: 'EN' },
+]
+
 export function Navbar({ query, onQueryChange, onReset, resetLabel, showReset }: NavbarProps) {
+  const { locale, setLocale, t } = useI18n()
+
   return (
     <header className="fixed inset-x-0 top-0 z-40 border-b border-white/5 bg-gradient-to-b from-black/90 via-black/75 to-black/30 backdrop-blur-md">
       <div className="mx-auto flex h-16 max-w-[1600px] items-center gap-3 px-4 md:h-[4.5rem] md:gap-6 md:px-10">
@@ -14,7 +24,7 @@ export function Navbar({ query, onQueryChange, onReset, resetLabel, showReset }:
           SAMUEL FLIX
         </a>
         <label className="relative min-w-0 flex-1">
-          <span className="sr-only">Buscar filmes</span>
+          <span className="sr-only">{t.searchLabel}</span>
           <svg
             viewBox="0 0 24 24"
             aria-hidden="true"
@@ -26,10 +36,32 @@ export function Navbar({ query, onQueryChange, onReset, resetLabel, showReset }:
           <input
             value={query}
             onChange={(event) => onQueryChange(event.target.value)}
-            placeholder="Buscar título, diretor, clima..."
+            placeholder={t.searchPlaceholder}
             className="w-full rounded bg-white/10 py-2 pl-10 pr-3 text-sm text-white outline-none ring-1 ring-white/10 placeholder:text-white/40 focus:bg-black/60 focus:ring-white/40"
           />
         </label>
+        <div
+          role="group"
+          aria-label={t.language}
+          className="flex shrink-0 overflow-hidden rounded-full border border-white/25 text-[11px] font-bold tracking-wider"
+        >
+          {LOCALES.map((option) => {
+            const active = option.id === locale
+            return (
+              <button
+                key={option.id}
+                type="button"
+                aria-pressed={active}
+                onClick={() => setLocale(option.id)}
+                className={`px-2.5 py-1.5 transition md:px-3 ${
+                  active ? 'bg-white text-black' : 'text-white/70 hover:bg-white/10 hover:text-white'
+                }`}
+              >
+                {option.label}
+              </button>
+            )
+          })}
+        </div>
         {showReset ? (
           <button
             type="button"

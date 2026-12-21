@@ -1,5 +1,8 @@
 import { useState } from 'react'
 import type { Movie } from '../types'
+import { useI18n } from '../i18n/LanguageContext'
+import { genreLabel } from '../i18n/labels'
+import { movieTitle } from '../i18n/text'
 import { genreColor } from '../lib/taxonomy'
 
 interface PosterProps {
@@ -9,6 +12,7 @@ interface PosterProps {
 }
 
 export function FallbackPoster({ movie, className = '' }: { movie: Movie; className?: string }) {
+  const { locale } = useI18n()
   const color = genreColor(movie.genres[0] ?? 'Ação')
   return (
     <div
@@ -21,10 +25,10 @@ export function FallbackPoster({ movie, className = '' }: { movie: Movie; classN
       <div className="absolute -right-6 top-8 h-24 w-24 rounded-full border border-white/20" />
       <div className="relative flex h-full flex-col justify-between p-3 text-left">
         <span className="text-[10px] font-semibold uppercase tracking-[0.22em] text-white/80">
-          {movie.genres[0]}
+          {genreLabel(movie.genres[0] ?? '', locale)}
         </span>
         <span className="text-lg font-extrabold leading-tight text-white drop-shadow">
-          {movie.title}
+          {movieTitle(movie, locale)}
         </span>
         <span className="text-xs font-medium text-white/75">{movie.year}</span>
       </div>
@@ -33,7 +37,9 @@ export function FallbackPoster({ movie, className = '' }: { movie: Movie; classN
 }
 
 export function Poster({ movie, className = '', priority = false }: PosterProps) {
+  const { locale, t } = useI18n()
   const [failed, setFailed] = useState(movie.posterUrl.length === 0)
+  const title = movieTitle(movie, locale)
 
   return (
     <div className={`relative overflow-hidden bg-neutral-900 ${className}`}>
@@ -42,7 +48,7 @@ export function Poster({ movie, className = '', priority = false }: PosterProps)
       ) : (
         <img
           src={movie.posterUrl}
-          alt={`Pôster de ${movie.title}`}
+          alt={t.posterAlt(title)}
           loading={priority ? 'eager' : 'lazy'}
           decoding="async"
           referrerPolicy="no-referrer"

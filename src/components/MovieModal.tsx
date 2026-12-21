@@ -1,6 +1,10 @@
 import { useEffect } from 'react'
 import { createPortal } from 'react-dom'
 import type { ScoredMovie } from '../types'
+import { movies } from '../data/movies'
+import { useI18n } from '../i18n/LanguageContext'
+import { genreLabels, keywordLabels } from '../i18n/labels'
+import { formatReason, movieSubtitle, movieSynopsis, movieTitle, reasonKey } from '../i18n/text'
 import { formatRating, formatRuntime } from '../lib/format'
 import { Poster } from './Poster'
 
@@ -13,9 +17,16 @@ interface MovieModalProps {
 }
 
 export function MovieModal({ item, favoriteIds, maxFavorites, onClose, onAddFavorite }: MovieModalProps) {
+  const { locale, t } = useI18n()
   const { movie, explanation } = item
   const already = favoriteIds.includes(movie.id)
   const full = favoriteIds.length >= maxFavorites
+  const title = movieTitle(movie, locale)
+  const subtitle = movieSubtitle(movie, locale)
+  const titleFor = (id: string) => {
+    const found = movies.find((entry) => entry.id === id)
+    return found ? movieTitle(found, locale) : id
+  }
 
   useEffect(() => {
     const onKey = (event: KeyboardEvent) => {
@@ -29,6 +40,9 @@ export function MovieModal({ item, favoriteIds, maxFavorites, onClose, onAddFavo
       window.removeEventListener('keydown', onKey)
     }
   }, [onClose])
+
+  const primary = explanation.primaryInfluence
+  const primaryTitle = titleFor(primary.id)
 
   return createPortal(
     <div className="fixed inset-0 z-50 flex items-end justify-center bg-black/75 p-0 sm:items-center sm:p-6" onClick={onClose}>
@@ -45,7 +59,7 @@ export function MovieModal({ item, favoriteIds, maxFavorites, onClose, onAddFavo
           <button
             type="button"
             onClick={onClose}
-            aria-label="Fechar"
+            aria-label={t.close}
             className="absolute right-3 top-3 flex h-9 w-9 items-center justify-center rounded-full bg-black/70 text-lg"
           >
             ×
@@ -54,56 +68,59 @@ export function MovieModal({ item, favoriteIds, maxFavorites, onClose, onAddFavo
         <div className="space-y-4 px-5 pb-6 pt-2 md:px-8">
           <div>
             <p className="text-sm font-bold text-match">
-              {explanation.matchPercent}% relevante
+              {t.match(explanation.matchPercent)}
               <span className="ml-2 font-medium text-white/50">score {item.score.toFixed(2)}</span>
             </p>
-            <h2 id="movie-dialog-title" className="text-3xl font-extrabold">{movie.title}</h2>
-            <p className="text-sm text-white/55">{movie.originalTitle}</p>
+            <h2 id="movie-dialog-title" className="text-3xl font-extrabold">{title}</h2>
+            {subtitle ? <p className="text-sm text-white/55">{subtitle}</p> : null}
           </div>
           <p className="text-sm text-white/75">
-            {movie.year} · {formatRuntime(movie.runtime)} · Nota {formatRating(movie.rating)} · {movie.genres.join(', ')}
+            {movie.year} · {formatRuntime(movie.runtime)} · {t.rating} {formatRating(movie.rating, locale)} ·{' '}
+            {genreLabels(movie.genres, locale).join(', ')}
           </p>
-          <p className="leading-relaxed text-white/90">{movie.synopsis}</p>
+          <p className="leading-relaxed text-white/90">{movieSynopsis(movie, locale)}</p>
           <p className="text-sm text-white/70">
-            <span className="text-white/45">Direção · </span>
+            <span className="text-white/45">{t.direction} · </span>
             {movie.director}
           </p>
           <div>
-            <p className="text-xs uppercase tracking-wider text-white/45">Palavras-chave</p>
+            <p className="text-xs uppercase tracking-wider text-white/45">{t.keywords}</p>
             <div className="mt-2 flex flex-wrap gap-2">
               {movie.keywords.map((keyword) => (
                 <span key={keyword} className="rounded-full bg-white/10 px-3 py-1 text-xs">
-                  {keyword}
+                  {keywordLabels([keyword], locale)[0]}
                 </span>
               ))}
             </div>
           </div>
           <div className="rounded-xl border border-white/10 bg-black/30 p-4">
-            <h3 className="font-semibold">Por que recomendamos</h3>
+            <h3 className="font-semibold">{t.why}</h3>
             <p className="mt-2 text-sm leading-relaxed text-white/80">
-              O favorito que mais influenciou esta nota foi{' '}
-              <strong>{explanation.primaryInfluence.title}</strong>
-              {' '}(similaridade {(explanation.primaryInfluence.similarity * 100).toFixed(0)}% no espaço de features).
+              {t.primaryInfluence(primaryTitle, Math.round(primary.similarity * 100))}
             </p>
             <ul className="mt-3 space-y-1 text-sm text-white/75">
               {explanation.influences.map((influence) => (
                 <li key={influence.id}>
-                  {influence.title} · {(influence.similarity * 100).toFixed(0)}% de sobreposição
+                  {titleFor(influence.id)} · {t.overlap(Math.round(influence.similarity * 100))}
                 </li>
               ))}
             </ul>
             <div className="mt-3 flex flex-wrap gap-2">
               {explanation.reasons.map((reason) => (
-                <span key={reason} className="rounded-full bg-flix/20 px-3 py-1 text-xs text-red-100">
-                  {reason}
+                <span key={reasonKey(reason)} className="rounded-full bg-flix/20 px-3 py-1 text-xs text-red-100">
+                  {formatReason(reason, locale, titleFor)}
                 </span>
               ))}
             </div>
             {explanation.matchedGenres.length > 0 ? (
-              <p className="mt-3 text-sm text-white/70">Gêneros que bateram: {explanation.matchedGenres.join(', ')}.</p>
+              <p className="mt-3 text-sm text-white/70">
+                {t.matchedGenres(genreLabels(explanation.matchedGenres, locale).join(', '))}
+              </p>
             ) : null}
             {explanation.matchedKeywords.length > 0 ? (
-              <p className="text-sm text-white/70">Climas que bateram: {explanation.matchedKeywords.join(', ')}.</p>
+              <p className="text-sm text-white/70">
+                {t.matchedKeywords(keywordLabels(explanation.matchedKeywords, locale).join(', '))}
+              </p>
             ) : null}
           </div>
           <div className="flex flex-wrap gap-3">
@@ -113,10 +130,10 @@ export function MovieModal({ item, favoriteIds, maxFavorites, onClose, onAddFavo
               onClick={() => onAddFavorite(movie.id)}
               className="rounded bg-flix px-4 py-3 text-sm font-bold disabled:cursor-not-allowed disabled:bg-white/10 disabled:text-white/40"
             >
-              {already ? 'Já está nos favoritos' : full ? 'Limite de 5 favoritos' : 'Adicionar aos favoritos'}
+              {already ? t.alreadyFavorite : full ? t.favoriteLimit : t.addFavorite}
             </button>
             <button type="button" onClick={onClose} className="rounded bg-white/10 px-4 py-3 text-sm font-semibold">
-              Fechar
+              {t.close}
             </button>
           </div>
         </div>
